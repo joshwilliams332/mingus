@@ -8553,7 +8553,7 @@
    ]
   },
   "2026_12_CAR_TB": {
-   "saved": "2026-11-29T21:54+00:00",
+   "saved": "2026-11-30T04:30+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -8564,11 +8564,11 @@
      "opp": "TB",
      "st": "rec_yds",
      "mean": 36.6,
-     "sd": 32.8,
+     "sd": 32.9,
      "mingus": 37.8,
-     "sleeper": 35.3,
+     "sleeper": 35.5,
      "line": 36.5,
-     "p_over": 0.3518,
+     "p_over": 0.3515,
      "inj": "Limited"
     },
     {
@@ -8593,12 +8593,12 @@
      "team": "TB",
      "opp": "CAR",
      "st": "rec_yds",
-     "mean": 35.0,
-     "sd": 27.6,
-     "mingus": 31.9,
-     "sleeper": 38.0,
+     "mean": 35.2,
+     "sd": 27.8,
+     "mingus": 32.2,
+     "sleeper": 38.2,
      "line": 27.5,
-     "p_over": 0.4996,
+     "p_over": 0.5026,
      "inj": null
     },
     {
@@ -8610,8 +8610,8 @@
      "st": "rec",
      "mean": 3.5,
      "sd": 2.5,
-     "mingus": 3.2,
-     "sleeper": 3.7,
+     "mingus": 3.3,
+     "sleeper": 3.8,
      "line": 3.5,
      "p_over": 0.3741,
      "inj": null
@@ -8623,12 +8623,12 @@
      "team": "TB",
      "opp": "CAR",
      "st": "pass_yds",
-     "mean": 176.4,
-     "sd": 80.9,
-     "mingus": 169.9,
-     "sleeper": 182.9,
+     "mean": 177.5,
+     "sd": 81.1,
+     "mingus": 171.0,
+     "sleeper": 184.0,
      "line": 158.5,
-     "p_over": 0.5876,
+     "p_over": 0.5926,
      "inj": null
     },
     {
@@ -8638,12 +8638,12 @@
      "team": "CAR",
      "opp": "TB",
      "st": "rush_yds",
-     "mean": 77.1,
-     "sd": 54.7,
-     "mingus": 86.6,
-     "sleeper": 67.7,
+     "mean": 76.7,
+     "sd": 54.5,
+     "mingus": 86.4,
+     "sleeper": 67.0,
      "line": 83.5,
-     "p_over": 0.3285,
+     "p_over": 0.3254,
      "inj": null
     },
     {
@@ -8654,11 +8654,11 @@
      "opp": "TB",
      "st": "rec_yds",
      "mean": 21.9,
-     "sd": 24.5,
+     "sd": 24.6,
      "mingus": 24.4,
-     "sleeper": 19.3,
+     "sleeper": 19.4,
      "line": 24.5,
-     "p_over": 0.2827,
+     "p_over": 0.2823,
      "inj": null
     },
     {
@@ -8685,8 +8685,8 @@
      "st": "rush_yds",
      "mean": 30.5,
      "sd": 40.5,
-     "mingus": 36.7,
-     "sleeper": 24.3,
+     "mingus": 36.8,
+     "sleeper": 24.2,
      "line": 32.5,
      "p_over": 0.2853,
      "inj": null
@@ -8699,11 +8699,11 @@
      "opp": "TB",
      "st": "rec_yds",
      "mean": 24.0,
-     "sd": 21.2,
+     "sd": 21.3,
      "mingus": 27.4,
-     "sleeper": 20.5,
+     "sleeper": 20.6,
      "line": 24.5,
-     "p_over": 0.342,
+     "p_over": 0.3416,
      "inj": "Limited"
     },
     {
@@ -8728,12 +8728,12 @@
      "team": "TB",
      "opp": "CAR",
      "st": "rec_yds",
-     "mean": 25.6,
-     "sd": 23.4,
-     "mingus": 24.3,
-     "sleeper": 26.9,
+     "mean": 25.7,
+     "sd": 23.5,
+     "mingus": 24.4,
+     "sleeper": 27.1,
      "line": 24.5,
-     "p_over": 0.3695,
+     "p_over": 0.3713,
      "inj": null
     },
     {
@@ -8745,7 +8745,7 @@
      "st": "rec",
      "mean": 2.8,
      "sd": 2.2,
-     "mingus": 2.7,
+     "mingus": 2.8,
      "sleeper": 2.9,
      "line": 2.5,
      "p_over": 0.4273,
@@ -8758,12 +8758,12 @@
      "team": "CAR",
      "opp": "TB",
      "st": "pass_yds",
-     "mean": 235.7,
-     "sd": 79.5,
-     "mingus": 245.6,
-     "sleeper": 225.7,
+     "mean": 236.4,
+     "sd": 79.7,
+     "mingus": 245.7,
+     "sleeper": 227.0,
      "line": 265.5,
-     "p_over": 0.3539,
+     "p_over": 0.3575,
      "inj": null
     },
     {
@@ -8773,12 +8773,12 @@
      "team": "TB",
      "opp": "CAR",
      "st": "rush_yds",
-     "mean": 99.7,
+     "mean": 99.6,
      "sd": 72.9,
-     "mingus": 102.0,
-     "sleeper": 97.3,
+     "mingus": 102.4,
+     "sleeper": 96.8,
      "line": 89.5,
-     "p_over": 0.4355,
+     "p_over": 0.4348,
      "inj": null
     },
     {
@@ -8788,12 +8788,12 @@
      "team": "CAR",
      "opp": "TB",
      "st": "rec_yds",
-     "mean": 49.1,
-     "sd": 49.7,
-     "mingus": 46.5,
-     "sleeper": 51.7,
+     "mean": 49.3,
+     "sd": 49.8,
+     "mingus": 46.6,
+     "sleeper": 52.0,
      "line": 48.5,
-     "p_over": 0.3426,
+     "p_over": 0.3447,
      "inj": null
     },
     {
@@ -8818,13 +8818,13 @@
      "team": "CAR",
      "opp": "TB",
      "st": "rec_yds",
-     "mean": 72.0,
-     "sd": 64.5,
-     "mingus": 71.4,
-     "sleeper": 72.5,
+     "mean": 72.2,
+     "sd": 64.7,
+     "mingus": 71.5,
+     "sleeper": 72.9,
      "line": 73.5,
-     "p_over": 0.3407,
-     "inj": "DNP"
+     "p_over": 0.342,
+     "inj": "Limited"
     },
     {
      "pid": "00-0040124",
@@ -8839,7 +8839,7 @@
      "sleeper": 4.9,
      "line": 5.5,
      "p_over": 0.3323,
-     "inj": "DNP"
+     "inj": "Limited"
     },
     {
      "pid": "00-0040129",
@@ -8848,12 +8848,12 @@
      "team": "TB",
      "opp": "CAR",
      "st": "rec_yds",
-     "mean": 39.9,
-     "sd": 33.6,
-     "mingus": 41.0,
-     "sleeper": 38.8,
+     "mean": 40.1,
+     "sd": 33.7,
+     "mingus": 41.3,
+     "sleeper": 39.0,
      "line": 37.5,
-     "p_over": 0.3892,
+     "p_over": 0.3921,
      "inj": null
     },
     {
@@ -8878,12 +8878,12 @@
      "team": "TB",
      "opp": "CAR",
      "st": "rec_yds",
-     "mean": 19.6,
-     "sd": 21.3,
-     "mingus": 29.2,
-     "sleeper": 10.1,
+     "mean": 19.8,
+     "sd": 21.4,
+     "mingus": 29.4,
+     "sleeper": 10.2,
      "line": 24.5,
-     "p_over": 0.2438,
+     "p_over": 0.2476,
      "inj": null
     },
     {
@@ -8895,7 +8895,7 @@
      "st": "rec",
      "mean": 1.5,
      "sd": 1.6,
-     "mingus": 2.2,
+     "mingus": 2.3,
      "sleeper": 0.7,
      "line": 1.5,
      "p_over": 0.3315,
@@ -8904,21 +8904,30 @@
    ],
    "td": [
     {
-     "pid": "00-0036555",
-     "name": "Chuba Hubbard",
-     "pos": "RB",
-     "team": "CAR",
-     "opp": "TB",
-     "p": 0.6146,
-     "inj": null
-    },
-    {
      "pid": "00-0039361",
      "name": "Bucky Irving",
      "pos": "RB",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.6138,
+     "p": 0.6177,
+     "inj": null
+    },
+    {
+     "pid": "00-0036555",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "opp": "TB",
+     "p": 0.6136,
+     "inj": null
+    },
+    {
+     "pid": "00-0040129",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "team": "TB",
+     "opp": "CAR",
+     "p": 0.304,
      "inj": null
     },
     {
@@ -8927,17 +8936,8 @@
      "pos": "WR",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.3012,
-     "inj": "DNP"
-    },
-    {
-     "pid": "00-0040129",
-     "name": "Emeka Egbuka",
-     "pos": "WR",
-     "team": "TB",
-     "opp": "CAR",
-     "p": 0.2996,
-     "inj": null
+     "p": 0.3001,
+     "inj": "Limited"
     },
     {
      "pid": "00-0036919",
@@ -8945,7 +8945,7 @@
      "pos": "RB",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.2258,
+     "p": 0.2295,
      "inj": null
     },
     {
@@ -8954,7 +8954,7 @@
      "pos": "WR",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.2216,
+     "p": 0.2207,
      "inj": null
     },
     {
@@ -8963,7 +8963,7 @@
      "pos": "WR",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.2005,
+     "p": 0.2039,
      "inj": null
     },
     {
@@ -8972,7 +8972,7 @@
      "pos": "TE",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.1965,
+     "p": 0.1999,
      "inj": null
     },
     {
@@ -8981,7 +8981,7 @@
      "pos": "TE",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.1913,
+     "p": 0.1905,
      "inj": "Limited"
     },
     {
@@ -8990,7 +8990,7 @@
      "pos": "TE",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.178,
+     "p": 0.1771,
      "inj": "Limited"
     },
     {
@@ -8999,7 +8999,7 @@
      "pos": "WR",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.1739,
+     "p": 0.177,
      "inj": null
     },
     {
@@ -9008,7 +9008,7 @@
      "pos": "WR",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.1531,
+     "p": 0.1559,
      "inj": null
     },
     {
@@ -9017,7 +9017,7 @@
      "pos": "QB",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.1525,
+     "p": 0.1553,
      "inj": null
     },
     {
@@ -9026,7 +9026,7 @@
      "pos": "QB",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.147,
+     "p": 0.1497,
      "inj": null
     },
     {
@@ -9035,8 +9035,8 @@
      "pos": "TE",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.144,
-     "inj": "DNP"
+     "p": 0.1433,
+     "inj": "Limited"
     },
     {
      "pid": "00-0037614",
@@ -9044,7 +9044,7 @@
      "pos": "WR",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.1307,
+     "p": 0.1301,
      "inj": null
     },
     {
@@ -9053,7 +9053,7 @@
      "pos": "RB",
      "team": "TB",
      "opp": "CAR",
-     "p": 0.1256,
+     "p": 0.1279,
      "inj": null
     },
     {
@@ -9062,7 +9062,7 @@
      "pos": "RB",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.1141,
+     "p": 0.1136,
      "inj": null
     },
     {
@@ -9071,7 +9071,7 @@
      "pos": "RB",
      "team": "CAR",
      "opp": "TB",
-     "p": 0.1129,
+     "p": 0.1123,
      "inj": null
     }
    ]
