@@ -1003,44 +1003,44 @@
    ]
   },
   "12": {
-   "n": 301,
-   "brier": 0.2313,
+   "n": 324,
+   "brier": 0.238,
    "coin": 0.25,
    "by_stat": {
     "pass_yds": {
-     "n": 21,
-     "mae": 53.25,
-     "bias_pct": 5.9,
-     "brier": 0.2138,
+     "n": 23,
+     "mae": 57.88,
+     "bias_pct": 1.5,
+     "brier": 0.2204,
      "coin": 0.25
     },
     "rush_yds": {
-     "n": 50,
-     "mae": 23.63,
-     "bias_pct": -7.4,
-     "brier": 0.236,
+     "n": 53,
+     "mae": 25.99,
+     "bias_pct": -11.7,
+     "brier": 0.2387,
      "coin": 0.25
     },
     "rec_yds": {
-     "n": 115,
-     "mae": 22.25,
-     "bias_pct": -0.9,
-     "brier": 0.2459,
+     "n": 124,
+     "mae": 22.71,
+     "bias_pct": -4.2,
+     "brier": 0.2503,
      "coin": 0.25
     },
     "rec": {
-     "n": 115,
-     "mae": 1.6,
-     "bias_pct": 5.6,
-     "brier": 0.2179,
+     "n": 124,
+     "mae": 1.61,
+     "bias_pct": 3.1,
+     "brier": 0.2288,
      "coin": 0.25
     }
    },
    "sources": {
-    "n": 301,
-    "ours": 42.4,
-    "sleeper": 38.7,
-    "blend": 39.7
+    "n": 324,
+    "ours": 42.7,
+    "sleeper": 39.5,
+    "blend": 40.3
    },
    "days": {
     "2026-11-25": {
@@ -1214,15 +1214,58 @@
      },
      "slot": "Sunday",
      "games": 10
+    },
+    "2026-11-30": {
+     "n": 23,
+     "brier": 0.3263,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 2,
+       "mae": 106.55,
+       "bias_pct": -51.5,
+       "brier": 0.2894,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 3,
+       "mae": 65.4,
+       "bias_pct": -65.4,
+       "brier": 0.2853,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 9,
+       "mae": 28.6,
+       "bias_pct": -53.6,
+       "brier": 0.3067,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 9,
+       "mae": 1.74,
+       "bias_pct": -30.6,
+       "brier": 0.3678,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 23,
+      "ours": 44.9,
+      "sleeper": 46.0,
+      "blend": 45.3
+     },
+     "slot": "MNF",
+     "games": 1
     }
    },
-   "complete": false,
+   "complete": true,
    "td": {
-    "n": 220,
-    "brier": 0.1565,
-    "flat": 0.1706,
+    "n": 237,
+    "brier": 0.1559,
+    "flat": 0.1736,
     "avg_p": 0.232,
-    "rate": 0.218,
+    "rate": 0.224,
     "calib": {
      "0.0": [
       3,
@@ -1230,19 +1273,19 @@
       0.0
      ],
      "0.1": [
-      112,
-      0.154,
-      0.143
+      122,
+      0.155,
+      0.139
      ],
      "0.2": [
-      58,
-      0.239,
-      0.259
+      61,
+      0.238,
+      0.262
      ],
      "0.3": [
-      26,
-      0.344,
-      0.269
+      28,
+      0.341,
+      0.286
      ],
      "0.4": [
       12,
@@ -1255,8 +1298,8 @@
       0.5
      ],
      "0.6": [
-      2,
-      0.601,
+      4,
+      0.608,
       1.0
      ],
      "0.7": [
@@ -1296,18 +1339,18 @@
      "opp": "PIT"
     },
     {
-     "name": "DeVonta Smith",
+     "name": "Jalen Coker",
      "st": "rec_yds",
-     "mean": 70.6,
-     "actual": 200.0,
-     "opp": "DAL"
+     "mean": 49.3,
+     "actual": 162.0,
+     "opp": "TB"
     },
     {
-     "name": "Josh Allen",
-     "st": "pass_yds",
-     "mean": 223.7,
-     "actual": 81.0,
-     "opp": "KC"
+     "name": "Chuba Hubbard",
+     "st": "rush_yds",
+     "mean": 76.7,
+     "actual": 198.0,
+     "opp": "TB"
     }
    ]
   }

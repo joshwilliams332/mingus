@@ -1,0 +1,66 @@
+{
+ "week": 12,
+ "tuned_at": "2026-12-01T12:11+00:00",
+ "train_rows": 45452,
+ "valid_rows": 337,
+ "this_season_weight": 4.0,
+ "train": {
+  "current": 0.2116,
+  "candidate": 0.21159
+ },
+ "valid": {
+  "current": 0.22119,
+  "candidate": 0.22075,
+  "coin": 0.25
+ },
+ "season_wins": {
+  "wins": 3,
+  "seasons": 10
+ },
+ "changes": [
+  {
+   "setting": "de",
+   "from": 0.125,
+   "to": 0.25
+  }
+ ],
+ "decision": "kept",
+ "why": "kept the current settings: the candidate was better in only 3 of 10 past seasons, or worse on week 12 (0.2207 vs 0.2212)",
+ "candidate": {
+  "vol": "exp",
+  "hl": 4,
+  "rate_hl": 6,
+  "K": 20,
+  "Ks": {
+   "pass_yds": 100,
+   "rec:TE": 50
+  },
+  "ds": 0.25,
+  "de": 0.25,
+  "cap": 0.05,
+  "is": 0.25,
+  "sc": 0.0,
+  "c": 1.06,
+  "cs": {
+   "pass_yds": 0.93
+  },
+  "k": 1.225,
+  "cv": {
+   "pass_yds": 0.3,
+   "rush_yds": 0.7,
+   "rec_yds": 0.8,
+   "rec": 0.7
+  },
+  "pw": 12,
+  "skew": [
+   "rec",
+   "rec_yds",
+   "rush_yds"
+  ],
+  "tfa": 0.25,
+  "tfc": 0.5,
+  "tft": 0.5,
+  "thl": 32,
+  "tgap": 1
+ }
+}

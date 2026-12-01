@@ -1,11 +1,13 @@
 {
- "checked": "2026-12-01T03:42+00:00",
+ "checked": "2026-12-01T12:11+00:00",
  "settings": {
   "state": "current"
  },
  "snapshot": {
-  "week": 12,
-  "state": "all started"
+  "week": 13,
+  "state": "saved",
+  "games": 14,
+  "rows": 378
  },
  "scored_weeks": [
   "8",
@@ -15,12 +17,14 @@
   "12"
  ],
  "tuning": {
-  "week": 11,
+  "week": 12,
   "state": "done",
-  "decision": "kept"
+  "decision": "kept",
+  "new": true
  },
  "report": {
-  "week": 11,
-  "state": "done"
+  "week": 12,
+  "state": "done",
+  "new": true
  }
 }
