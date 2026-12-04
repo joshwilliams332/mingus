@@ -1353,6 +1353,171 @@
      "opp": "TB"
     }
    ]
+  },
+  "13": {
+   "n": 30,
+   "brier": 0.2217,
+   "coin": 0.25,
+   "by_stat": {
+    "pass_yds": {
+     "n": 2,
+     "mae": 82.25,
+     "bias_pct": 6.4,
+     "brier": 0.233,
+     "coin": 0.25
+    },
+    "rush_yds": {
+     "n": 4,
+     "mae": 33.7,
+     "bias_pct": 28.2,
+     "brier": 0.162,
+     "coin": 0.25
+    },
+    "rec_yds": {
+     "n": 12,
+     "mae": 18.27,
+     "bias_pct": 1.7,
+     "brier": 0.2499,
+     "coin": 0.25
+    },
+    "rec": {
+     "n": 12,
+     "mae": 1.22,
+     "bias_pct": -0.5,
+     "brier": 0.2115,
+     "coin": 0.25
+    }
+   },
+   "sources": {
+    "n": 30,
+    "ours": 53.4,
+    "sleeper": 49.0,
+    "blend": 51.0
+   },
+   "days": {
+    "2026-12-03": {
+     "n": 30,
+     "brier": 0.2217,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 2,
+       "mae": 82.25,
+       "bias_pct": 6.4,
+       "brier": 0.233,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 4,
+       "mae": 33.7,
+       "bias_pct": 28.2,
+       "brier": 0.162,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 12,
+       "mae": 18.27,
+       "bias_pct": 1.7,
+       "brier": 0.2499,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 12,
+       "mae": 1.22,
+       "bias_pct": -0.5,
+       "brier": 0.2115,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 30,
+      "ours": 53.4,
+      "sleeper": 49.0,
+      "blend": 51.0
+     },
+     "slot": "TNF",
+     "games": 1
+    }
+   },
+   "complete": false,
+   "td": {
+    "n": 15,
+    "brier": 0.0701,
+    "flat": 0.0622,
+    "avg_p": 0.262,
+    "rate": 0.067,
+    "calib": {
+     "0.1": [
+      8,
+      0.158,
+      0.0
+     ],
+     "0.2": [
+      3,
+      0.242,
+      0.0
+     ],
+     "0.3": [
+      1,
+      0.394,
+      0.0
+     ],
+     "0.4": [
+      2,
+      0.447,
+      0.0
+     ],
+     "0.6": [
+      1,
+      0.658,
+      1.0
+     ]
+    }
+   },
+   "misses": [
+    {
+     "name": "Josh Downs",
+     "st": "rec",
+     "mean": 3.1,
+     "actual": 8.0,
+     "opp": "LA"
+    },
+    {
+     "name": "Josh Downs",
+     "st": "rec_yds",
+     "mean": 39.7,
+     "actual": 86.0,
+     "opp": "LA"
+    },
+    {
+     "name": "Emmett Johnson",
+     "st": "rush_yds",
+     "mean": 43.8,
+     "actual": -2.0,
+     "opp": "LA"
+    },
+    {
+     "name": "Matthew Stafford",
+     "st": "pass_yds",
+     "mean": 223.4,
+     "actual": 126.0,
+     "opp": "KC"
+    },
+    {
+     "name": "Kyren Williams",
+     "st": "rush_yds",
+     "mean": 49.6,
+     "actual": 14.0,
+     "opp": "KC"
+    },
+    {
+     "name": "Travis Kelce",
+     "st": "rec_yds",
+     "mean": 57.5,
+     "actual": 14.0,
+     "opp": "LA"
+    }
+   ]
   }
  }
 }

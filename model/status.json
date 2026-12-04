@@ -1,20 +1,21 @@
 {
- "checked": "2026-12-03T22:18+00:00",
+ "checked": "2026-12-04T11:40+00:00",
  "settings": {
   "state": "current"
  },
  "snapshot": {
   "week": 13,
   "state": "saved",
-  "games": 14,
-  "rows": 380
+  "games": 13,
+  "rows": 344
  },
  "scored_weeks": [
   "8",
   "9",
   "10",
   "11",
-  "12"
+  "12",
+  "13"
  ],
  "tuning": {
   "week": 12,
