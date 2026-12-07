@@ -1355,44 +1355,44 @@
    ]
   },
   "13": {
-   "n": 30,
-   "brier": 0.2217,
+   "n": 260,
+   "brier": 0.2425,
    "coin": 0.25,
    "by_stat": {
     "pass_yds": {
-     "n": 2,
-     "mae": 82.25,
-     "bias_pct": 6.4,
-     "brier": 0.233,
+     "n": 18,
+     "mae": 73.64,
+     "bias_pct": 2.4,
+     "brier": 0.2501,
      "coin": 0.25
     },
     "rush_yds": {
-     "n": 4,
-     "mae": 33.7,
-     "bias_pct": 28.2,
-     "brier": 0.162,
+     "n": 40,
+     "mae": 30.4,
+     "bias_pct": 7.3,
+     "brier": 0.2174,
      "coin": 0.25
     },
     "rec_yds": {
-     "n": 12,
-     "mae": 18.27,
-     "bias_pct": 1.7,
-     "brier": 0.2499,
+     "n": 101,
+     "mae": 25.44,
+     "bias_pct": -7.2,
+     "brier": 0.2594,
      "coin": 0.25
     },
     "rec": {
-     "n": 12,
-     "mae": 1.22,
-     "bias_pct": -0.5,
-     "brier": 0.2115,
+     "n": 101,
+     "mae": 1.57,
+     "bias_pct": 5.5,
+     "brier": 0.2342,
      "coin": 0.25
     }
    },
    "sources": {
-    "n": 30,
-    "ours": 53.4,
-    "sleeper": 49.0,
-    "blend": 51.0
+    "n": 258,
+    "ours": 49.8,
+    "sleeper": 48.0,
+    "blend": 48.4
    },
    "days": {
     "2026-12-03": {
@@ -1437,85 +1437,143 @@
      },
      "slot": "TNF",
      "games": 1
+    },
+    "2026-12-06": {
+     "n": 230,
+     "brier": 0.2452,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 16,
+       "mae": 72.56,
+       "bias_pct": 1.9,
+       "brier": 0.2522,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 36,
+       "mae": 30.03,
+       "bias_pct": 4.6,
+       "brier": 0.2235,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 89,
+       "mae": 26.4,
+       "bias_pct": -8.2,
+       "brier": 0.2607,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 89,
+       "mae": 1.62,
+       "bias_pct": 6.2,
+       "brier": 0.2373,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 228,
+      "ours": 49.4,
+      "sleeper": 47.9,
+      "blend": 48.2
+     },
+     "slot": "Sunday",
+     "games": 11
     }
    },
    "complete": false,
    "td": {
-    "n": 15,
-    "brier": 0.0701,
-    "flat": 0.0622,
-    "avg_p": 0.262,
-    "rate": 0.067,
+    "n": 181,
+    "brier": 0.1828,
+    "flat": 0.1949,
+    "avg_p": 0.232,
+    "rate": 0.265,
     "calib": {
+     "0.0": [
+      7,
+      0.081,
+      0.143
+     ],
      "0.1": [
-      8,
-      0.158,
-      0.0
+      93,
+      0.155,
+      0.161
      ],
      "0.2": [
-      3,
-      0.242,
-      0.0
+      42,
+      0.239,
+      0.381
      ],
      "0.3": [
-      1,
-      0.394,
-      0.0
+      22,
+      0.344,
+      0.364
      ],
      "0.4": [
-      2,
-      0.447,
-      0.0
+      6,
+      0.434,
+      0.333
+     ],
+     "0.5": [
+      5,
+      0.543,
+      0.2
      ],
      "0.6": [
+      5,
+      0.641,
+      0.8
+     ],
+     "0.7": [
       1,
-      0.658,
+      0.784,
       1.0
      ]
     }
    },
    "misses": [
     {
-     "name": "Josh Downs",
-     "st": "rec",
-     "mean": 3.1,
-     "actual": 8.0,
-     "opp": "LA"
-    },
-    {
-     "name": "Josh Downs",
+     "name": "Darnell Mooney",
      "st": "rec_yds",
-     "mean": 39.7,
-     "actual": 86.0,
-     "opp": "LA"
+     "mean": 18.2,
+     "actual": 106.0,
+     "opp": "SF"
     },
     {
-     "name": "Emmett Johnson",
+     "name": "Audric Estime",
      "st": "rush_yds",
-     "mean": 43.8,
-     "actual": -2.0,
-     "opp": "LA"
+     "mean": 20.8,
+     "actual": 106.0,
+     "opp": "GB"
     },
     {
-     "name": "Matthew Stafford",
+     "name": "Michael Penix Jr.",
      "st": "pass_yds",
-     "mean": 223.4,
-     "actual": 126.0,
-     "opp": "KC"
+     "mean": 222.8,
+     "actual": 0.0,
+     "opp": "DET"
     },
     {
-     "name": "Kyren Williams",
-     "st": "rush_yds",
-     "mean": 49.6,
-     "actual": 14.0,
-     "opp": "KC"
+     "name": "Jayden Daniels",
+     "st": "pass_yds",
+     "mean": 226.2,
+     "actual": 0.0,
+     "opp": "TEN"
     },
     {
-     "name": "Travis Kelce",
+     "name": "Pat Bryant",
+     "st": "rec",
+     "mean": 2.7,
+     "actual": 8.0,
+     "opp": "MIA"
+    },
+    {
+     "name": "Justin Jefferson",
      "st": "rec_yds",
-     "mean": 57.5,
-     "actual": 14.0,
-     "opp": "LA"
+     "mean": 76.7,
+     "actual": 219.0,
+     "opp": "CAR"
     }
    ]
   }

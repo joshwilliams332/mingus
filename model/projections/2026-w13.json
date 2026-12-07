@@ -8027,7 +8027,7 @@
    ]
   },
   "2026_13_DAL_SEA": {
-   "saved": "2026-12-06T22:02+00:00",
+   "saved": "2026-12-07T04:36+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -8037,12 +8037,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "pass_yds",
-     "mean": 250.8,
-     "sd": 80.9,
-     "mingus": 264.4,
-     "sleeper": 237.1,
+     "mean": 251.6,
+     "sd": 81.1,
+     "mingus": 265.8,
+     "sleeper": 237.5,
      "line": 278.5,
-     "p_over": 0.366,
+     "p_over": 0.3701,
      "inj": null
     },
     {
@@ -8052,13 +8052,13 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec_yds",
-     "mean": 34.2,
-     "sd": 26.7,
-     "mingus": 33.6,
-     "sleeper": 34.8,
+     "mean": 35.1,
+     "sd": 27.3,
+     "mingus": 35.3,
+     "sleeper": 34.9,
      "line": 28.5,
-     "p_over": 0.4679,
-     "inj": "DNP"
+     "p_over": 0.4836,
+     "inj": "Limited"
     },
     {
      "pid": "00-0033908",
@@ -8069,11 +8069,11 @@
      "st": "rec",
      "mean": 2.7,
      "sd": 2.0,
-     "mingus": 2.7,
+     "mingus": 2.9,
      "sleeper": 2.6,
      "line": 2.5,
      "p_over": 0.4151,
-     "inj": "DNP"
+     "inj": "Limited"
     },
     {
      "pid": "00-0034869",
@@ -8082,12 +8082,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "pass_yds",
-     "mean": 234.9,
-     "sd": 101.1,
-     "mingus": 226.9,
-     "sleeper": 242.8,
+     "mean": 235.4,
+     "sd": 101.2,
+     "mingus": 227.5,
+     "sleeper": 243.3,
      "line": 211.5,
-     "p_over": 0.5915,
+     "p_over": 0.5933,
      "inj": null
     },
     {
@@ -8097,12 +8097,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "pass_yds",
-     "mean": 176.4,
-     "sd": 58.8,
-     "mingus": 176.4,
+     "mean": 177.0,
+     "sd": 59.0,
+     "mingus": 177.0,
      "sleeper": null,
      "line": 209.5,
-     "p_over": 0.2867,
+     "p_over": 0.2909,
      "inj": "Out"
     },
     {
@@ -8112,12 +8112,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rec_yds",
-     "mean": 93.1,
-     "sd": 80.7,
-     "mingus": 107.1,
-     "sleeper": 79.2,
+     "mean": 94.8,
+     "sd": 81.6,
+     "mingus": 110.2,
+     "sleeper": 79.3,
      "line": 103.5,
-     "p_over": 0.303,
+     "p_over": 0.312,
      "inj": null
     },
     {
@@ -8127,12 +8127,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rec",
-     "mean": 7.3,
-     "sd": 5.4,
-     "mingus": 8.2,
+     "mean": 7.5,
+     "sd": 5.5,
+     "mingus": 8.4,
      "sleeper": 6.5,
      "line": 7.5,
-     "p_over": 0.3552,
+     "p_over": 0.3715,
      "inj": null
     },
     {
@@ -8142,12 +8142,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rush_yds",
-     "mean": 67.2,
-     "sd": 50.4,
-     "mingus": 78.3,
-     "sleeper": 56.1,
+     "mean": 67.8,
+     "sd": 50.7,
+     "mingus": 79.6,
+     "sleeper": 56.0,
      "line": 71.5,
-     "p_over": 0.3347,
+     "p_over": 0.3398,
      "inj": null
     },
     {
@@ -8157,12 +8157,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rec_yds",
-     "mean": 73.3,
-     "sd": 59.6,
-     "mingus": 80.7,
-     "sleeper": 65.8,
+     "mean": 74.5,
+     "sd": 60.4,
+     "mingus": 83.1,
+     "sleeper": 65.9,
      "line": 77.5,
-     "p_over": 0.332,
+     "p_over": 0.3406,
      "inj": null
     },
     {
@@ -8172,12 +8172,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rec",
-     "mean": 5.4,
+     "mean": 5.5,
      "sd": 4.1,
-     "mingus": 6.0,
+     "mingus": 6.2,
      "sleeper": 4.8,
      "line": 5.5,
-     "p_over": 0.3577,
+     "p_over": 0.3698,
      "inj": null
     },
     {
@@ -8187,12 +8187,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec_yds",
-     "mean": 27.2,
-     "sd": 25.6,
-     "mingus": 25.6,
+     "mean": 27.8,
+     "sd": 26.0,
+     "mingus": 26.9,
      "sleeper": 28.7,
      "line": 19.5,
-     "p_over": 0.5078,
+     "p_over": 0.5203,
      "inj": null
     },
     {
@@ -8203,11 +8203,11 @@
      "opp": "DAL",
      "st": "rec",
      "mean": 2.1,
-     "sd": 1.7,
-     "mingus": 2.2,
+     "sd": 1.8,
+     "mingus": 2.3,
      "sleeper": 2.0,
      "line": 1.5,
-     "p_over": 0.5474,
+     "p_over": 0.5328,
      "inj": null
     },
     {
@@ -8217,12 +8217,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec_yds",
-     "mean": 128.8,
-     "sd": 95.5,
-     "mingus": 137.2,
-     "sleeper": 120.5,
+     "mean": 132.3,
+     "sd": 97.8,
+     "mingus": 143.7,
+     "sleeper": 120.8,
      "line": 122.5,
-     "p_over": 0.3993,
+     "p_over": 0.4154,
      "inj": null
     },
     {
@@ -8232,12 +8232,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec",
-     "mean": 8.0,
-     "sd": 5.3,
-     "mingus": 8.8,
+     "mean": 8.3,
+     "sd": 5.4,
+     "mingus": 9.2,
      "sleeper": 7.3,
      "line": 7.5,
-     "p_over": 0.4228,
+     "p_over": 0.4497,
      "inj": null
     },
     {
@@ -8247,12 +8247,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rush_yds",
-     "mean": 29.6,
-     "sd": 25.8,
-     "mingus": 29.6,
+     "mean": 29.9,
+     "sd": 25.9,
+     "mingus": 29.9,
      "sleeper": null,
      "line": 26.5,
-     "p_over": 0.4095,
+     "p_over": 0.4158,
      "inj": null
     },
     {
@@ -8262,12 +8262,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rush_yds",
-     "mean": 44.9,
-     "sd": 40.0,
-     "mingus": 60.0,
-     "sleeper": 29.7,
+     "mean": 48.0,
+     "sd": 41.7,
+     "mingus": 66.5,
+     "sleeper": 29.6,
      "line": 57.5,
-     "p_over": 0.2402,
+     "p_over": 0.269,
      "inj": null
     },
     {
@@ -8277,12 +8277,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rec_yds",
-     "mean": 37.7,
-     "sd": 33.4,
-     "mingus": 38.9,
-     "sleeper": 36.4,
+     "mean": 38.3,
+     "sd": 33.7,
+     "mingus": 40.1,
+     "sleeper": 36.5,
      "line": 43.5,
-     "p_over": 0.2848,
+     "p_over": 0.2923,
      "inj": null
     },
     {
@@ -8294,7 +8294,7 @@
      "st": "rec",
      "mean": 3.2,
      "sd": 2.5,
-     "mingus": 3.1,
+     "mingus": 3.2,
      "sleeper": 3.3,
      "line": 3.5,
      "p_over": 0.3174,
@@ -8307,12 +8307,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec_yds",
-     "mean": 29.7,
-     "sd": 25.6,
-     "mingus": 29.4,
-     "sleeper": 29.9,
+     "mean": 30.4,
+     "sd": 26.1,
+     "mingus": 30.9,
+     "sleeper": 30.0,
      "line": 22.5,
-     "p_over": 0.4999,
+     "p_over": 0.5133,
      "inj": null
     },
     {
@@ -8324,7 +8324,7 @@
      "st": "rec",
      "mean": 3.3,
      "sd": 2.3,
-     "mingus": 3.5,
+     "mingus": 3.7,
      "sleeper": 3.0,
      "line": 2.5,
      "p_over": 0.5504,
@@ -8338,12 +8338,12 @@
      "opp": "DAL",
      "st": "rush_yds",
      "mean": 40.8,
-     "sd": 29.5,
+     "sd": 29.4,
      "mingus": 40.8,
      "sleeper": null,
      "line": 33.5,
-     "p_over": 0.4919,
-     "inj": "DNP"
+     "p_over": 0.4926,
+     "inj": "Out"
     },
     {
      "pid": "00-0037120",
@@ -8352,12 +8352,12 @@
      "team": "DAL",
      "opp": "SEA",
      "st": "rush_yds",
-     "mean": 26.8,
-     "sd": 25.8,
-     "mingus": 26.8,
+     "mean": 27.1,
+     "sd": 26.0,
+     "mingus": 27.1,
      "sleeper": null,
      "line": 27.5,
-     "p_over": 0.3311,
+     "p_over": 0.3365,
      "inj": "Out"
     },
     {
@@ -8367,12 +8367,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec_yds",
-     "mean": 17.7,
-     "sd": 18.0,
-     "mingus": 24.1,
+     "mean": 18.2,
+     "sd": 18.3,
+     "mingus": 25.1,
      "sleeper": 11.3,
      "line": 19.5,
-     "p_over": 0.2959,
+     "p_over": 0.3084,
      "inj": null
     },
     {
@@ -8382,12 +8382,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rec",
-     "mean": 1.4,
+     "mean": 1.5,
      "sd": 1.3,
-     "mingus": 1.9,
+     "mingus": 2.0,
      "sleeper": 0.9,
      "line": 1.5,
-     "p_over": 0.315,
+     "p_over": 0.3541,
      "inj": null
     },
     {
@@ -8397,12 +8397,12 @@
      "team": "SEA",
      "opp": "DAL",
      "st": "rush_yds",
-     "mean": 84.6,
-     "sd": 64.9,
-     "mingus": 75.2,
-     "sleeper": 94.0,
+     "mean": 94.8,
+     "sd": 72.3,
+     "mingus": 95.9,
+     "sleeper": 93.8,
      "line": 63.5,
-     "p_over": 0.5325,
+     "p_over": 0.6,
      "inj": null
     }
    ],
@@ -8413,7 +8413,7 @@
      "pos": "RB",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.619,
+     "p": 0.6216,
      "inj": null
     },
     {
@@ -8422,7 +8422,7 @@
      "pos": "RB",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.5105,
+     "p": 0.5085,
      "inj": null
     },
     {
@@ -8431,7 +8431,7 @@
      "pos": "WR",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.507,
+     "p": 0.5051,
      "inj": null
     },
     {
@@ -8440,7 +8440,7 @@
      "pos": "WR",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.4843,
+     "p": 0.4878,
      "inj": null
     },
     {
@@ -8449,7 +8449,7 @@
      "pos": "RB",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.3963,
+     "p": 0.394,
      "inj": null
     },
     {
@@ -8458,7 +8458,7 @@
      "pos": "WR",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.385,
+     "p": 0.3883,
      "inj": null
     },
     {
@@ -8467,8 +8467,8 @@
      "pos": "RB",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.311,
-     "inj": "DNP"
+     "p": 0.3089,
+     "inj": "Out"
     },
     {
      "pid": "00-0039793",
@@ -8476,7 +8476,7 @@
      "pos": "TE",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.3051,
+     "p": 0.303,
      "inj": null
     },
     {
@@ -8485,7 +8485,7 @@
      "pos": "RB",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.2878,
+     "p": 0.2907,
      "inj": null
     },
     {
@@ -8494,8 +8494,8 @@
      "pos": "WR",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.2563,
-     "inj": "DNP"
+     "p": 0.2544,
+     "inj": "Limited"
     },
     {
      "pid": "00-0037545",
@@ -8503,16 +8503,7 @@
      "pos": "WR",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.2137,
-     "inj": null
-    },
-    {
-     "pid": "00-0040648",
-     "name": "Tory Horton",
-     "pos": "WR",
-     "team": "SEA",
-     "opp": "DAL",
-     "p": 0.21,
+     "p": 0.2121,
      "inj": null
     },
     {
@@ -8521,7 +8512,16 @@
      "pos": "WR",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.2096,
+     "p": 0.2119,
+     "inj": null
+    },
+    {
+     "pid": "00-0040648",
+     "name": "Tory Horton",
+     "pos": "WR",
+     "team": "SEA",
+     "opp": "DAL",
+     "p": 0.2084,
      "inj": null
     },
     {
@@ -8530,8 +8530,8 @@
      "pos": "TE",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.1954,
-     "inj": "DNP"
+     "p": 0.1976,
+     "inj": "Out"
     },
     {
      "pid": "00-0037120",
@@ -8539,7 +8539,7 @@
      "pos": "RB",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.19,
+     "p": 0.1922,
      "inj": "Out"
     },
     {
@@ -8548,7 +8548,7 @@
      "pos": "RB",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.1883,
+     "p": 0.1868,
      "inj": "Out"
     },
     {
@@ -8557,7 +8557,7 @@
      "pos": "QB",
      "team": "SEA",
      "opp": "DAL",
-     "p": 0.1783,
+     "p": 0.1769,
      "inj": "Out"
     },
     {
@@ -8566,8 +8566,8 @@
      "pos": "WR",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.1606,
-     "inj": "DNP"
+     "p": 0.1625,
+     "inj": "Out"
     },
     {
      "pid": "00-0033077",
@@ -8575,16 +8575,7 @@
      "pos": "QB",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.16,
-     "inj": null
-    },
-    {
-     "pid": "00-0037745",
-     "name": "Velus Jones Jr.",
-     "pos": "RB",
-     "team": "SEA",
-     "opp": "DAL",
-     "p": 0.1584,
+     "p": 0.1619,
      "inj": null
     },
     {
@@ -8593,7 +8584,16 @@
      "pos": "TE",
      "team": "DAL",
      "opp": "SEA",
-     "p": 0.1582,
+     "p": 0.1601,
+     "inj": null
+    },
+    {
+     "pid": "00-0037745",
+     "name": "Velus Jones Jr.",
+     "pos": "RB",
+     "team": "SEA",
+     "opp": "DAL",
+     "p": 0.1571,
      "inj": null
     }
    ]
