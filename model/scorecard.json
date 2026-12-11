@@ -1619,6 +1619,171 @@
      "opp": "CAR"
     }
    ]
+  },
+  "14": {
+   "n": 24,
+   "brier": 0.2624,
+   "coin": 0.25,
+   "by_stat": {
+    "pass_yds": {
+     "n": 2,
+     "mae": 8.0,
+     "bias_pct": -1.5,
+     "brier": 0.1675,
+     "coin": 0.25
+    },
+    "rush_yds": {
+     "n": 4,
+     "mae": 18.1,
+     "bias_pct": 38.2,
+     "brier": 0.1661,
+     "coin": 0.25
+    },
+    "rec_yds": {
+     "n": 9,
+     "mae": 14.98,
+     "bias_pct": 5.9,
+     "brier": 0.326,
+     "coin": 0.25
+    },
+    "rec": {
+     "n": 9,
+     "mae": 0.9,
+     "bias_pct": -4.2,
+     "brier": 0.2626,
+     "coin": 0.25
+    }
+   },
+   "sources": {
+    "n": 24,
+    "ours": 28.5,
+    "sleeper": 26.7,
+    "blend": 24.8
+   },
+   "days": {
+    "2026-12-10": {
+     "n": 24,
+     "brier": 0.2624,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 2,
+       "mae": 8.0,
+       "bias_pct": -1.5,
+       "brier": 0.1675,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 4,
+       "mae": 18.1,
+       "bias_pct": 38.2,
+       "brier": 0.1661,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 9,
+       "mae": 14.98,
+       "bias_pct": 5.9,
+       "brier": 0.326,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 9,
+       "mae": 0.9,
+       "bias_pct": -4.2,
+       "brier": 0.2626,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 24,
+      "ours": 28.5,
+      "sleeper": 26.7,
+      "blend": 24.8
+     },
+     "slot": "TNF",
+     "games": 1
+    }
+   },
+   "complete": false,
+   "td": {
+    "n": 15,
+    "brier": 0.0813,
+    "flat": 0.0622,
+    "avg_p": 0.214,
+    "rate": 0.067,
+    "calib": {
+     "0.0": [
+      1,
+      0.1,
+      0.0
+     ],
+     "0.1": [
+      9,
+      0.155,
+      0.0
+     ],
+     "0.2": [
+      1,
+      0.25,
+      0.0
+     ],
+     "0.3": [
+      3,
+      0.351,
+      0.333
+     ],
+     "0.4": [
+      1,
+      0.414,
+      0.0
+     ]
+    }
+   },
+   "misses": [
+    {
+     "name": "Romeo Doubs",
+     "st": "rec",
+     "mean": 2.0,
+     "actual": 4.0,
+     "opp": "MIN"
+    },
+    {
+     "name": "Tai Felton",
+     "st": "rec_yds",
+     "mean": 21.2,
+     "actual": 0.0,
+     "opp": "NE"
+    },
+    {
+     "name": "Tai Felton",
+     "st": "rec",
+     "mean": 1.8,
+     "actual": 0.0,
+     "opp": "NE"
+    },
+    {
+     "name": "Mack Hollins",
+     "st": "rec_yds",
+     "mean": 42.9,
+     "actual": 14.0,
+     "opp": "MIN"
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "st": "rec_yds",
+     "mean": 22.4,
+     "actual": 1.0,
+     "opp": "MIN"
+    },
+    {
+     "name": "Corey Kiner",
+     "st": "rush_yds",
+     "mean": 29.8,
+     "actual": 11.0,
+     "opp": "MIN"
+    }
+   ]
   }
  }
 }
