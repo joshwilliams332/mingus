@@ -8398,7 +8398,7 @@
    ]
   },
   "2026_14_PIT_JAX": {
-   "saved": "2026-12-14T05:17+00:00",
+   "saved": "2026-12-14T10:59+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -8423,12 +8423,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "rush_yds",
-     "mean": 23.4,
-     "sd": 21.2,
+     "mean": 23.3,
+     "sd": 21.1,
      "mingus": 30.0,
-     "sleeper": 16.7,
+     "sleeper": 16.6,
      "line": 16.5,
-     "p_over": 0.5256,
+     "p_over": 0.5235,
      "inj": null
     },
     {
@@ -8439,11 +8439,11 @@
      "opp": "PIT",
      "st": "rec_yds",
      "mean": 60.2,
-     "sd": 45.8,
-     "mingus": 71.1,
-     "sleeper": 49.3,
+     "sd": 45.9,
+     "mingus": 70.9,
+     "sleeper": 49.5,
      "line": 53.5,
-     "p_over": 0.4351,
+     "p_over": 0.4348,
      "inj": null
     },
     {
@@ -8468,12 +8468,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rec_yds",
-     "mean": 42.5,
-     "sd": 40.9,
+     "mean": 42.9,
+     "sd": 41.0,
      "mingus": 45.4,
-     "sleeper": 39.6,
+     "sleeper": 40.3,
      "line": 44.5,
-     "p_over": 0.3222,
+     "p_over": 0.327,
      "inj": null
     },
     {
@@ -8484,11 +8484,11 @@
      "opp": "JAX",
      "st": "rec",
      "mean": 3.3,
-     "sd": 2.9,
+     "sd": 3.0,
      "mingus": 3.5,
      "sleeper": 3.0,
      "line": 3.5,
-     "p_over": 0.3242,
+     "p_over": 0.3214,
      "inj": null
     },
     {
@@ -8498,12 +8498,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rush_yds",
-     "mean": 33.3,
-     "sd": 27.4,
+     "mean": 33.5,
+     "sd": 27.5,
      "mingus": 27.8,
-     "sleeper": 38.7,
+     "sleeper": 39.1,
      "line": 31.5,
-     "p_over": 0.3889,
+     "p_over": 0.3924,
      "inj": "Questionable"
     },
     {
@@ -8513,12 +8513,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "rush_yds",
-     "mean": 17.2,
-     "sd": 18.8,
+     "mean": 17.1,
+     "sd": 18.7,
      "mingus": 30.1,
      "sleeper": 4.2,
      "line": 32.5,
-     "p_over": 0.1228,
+     "p_over": 0.1215,
      "inj": null
     },
     {
@@ -8528,12 +8528,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rec_yds",
-     "mean": 26.1,
-     "sd": 24.6,
-     "mingus": 24.9,
-     "sleeper": 27.3,
+     "mean": 26.4,
+     "sd": 24.8,
+     "mingus": 25.0,
+     "sleeper": 27.8,
      "line": 25.5,
-     "p_over": 0.3559,
+     "p_over": 0.3616,
      "inj": null
     },
     {
@@ -8558,12 +8558,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rec_yds",
-     "mean": 24.1,
-     "sd": 20.1,
-     "mingus": 24.2,
-     "sleeper": 24.0,
+     "mean": 24.2,
+     "sd": 20.2,
+     "mingus": 24.1,
+     "sleeper": 24.4,
      "line": 28.5,
-     "p_over": 0.2762,
+     "p_over": 0.2781,
      "inj": null
     },
     {
@@ -8588,12 +8588,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "pass_yds",
-     "mean": 247.2,
-     "sd": 82.7,
-     "mingus": 248.1,
-     "sleeper": 246.3,
+     "mean": 247.4,
+     "sd": 82.8,
+     "mingus": 247.3,
+     "sleeper": 247.5,
      "line": 249.5,
-     "p_over": 0.4889,
+     "p_over": 0.4899,
      "inj": null
     },
     {
@@ -8603,12 +8603,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rush_yds",
-     "mean": 63.1,
-     "sd": 51.0,
+     "mean": 63.4,
+     "sd": 51.1,
      "mingus": 62.0,
-     "sleeper": 64.2,
+     "sleeper": 64.9,
      "line": 71.5,
-     "p_over": 0.2978,
+     "p_over": 0.3002,
      "inj": null
     },
     {
@@ -8618,12 +8618,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rec_yds",
-     "mean": 18.5,
-     "sd": 23.7,
-     "mingus": 21.9,
-     "sleeper": 15.1,
+     "mean": 18.7,
+     "sd": 23.8,
+     "mingus": 22.0,
+     "sleeper": 15.3,
      "line": 28.5,
-     "p_over": 0.1759,
+     "p_over": 0.1788,
      "inj": null
     },
     {
@@ -8648,12 +8648,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "rec_yds",
-     "mean": 77.6,
-     "sd": 66.9,
-     "mingus": 77.6,
+     "mean": 77.4,
+     "sd": 66.8,
+     "mingus": 77.4,
      "sleeper": null,
      "line": 74.5,
-     "p_over": 0.3752,
+     "p_over": 0.3738,
      "inj": "Out"
     },
     {
@@ -8678,12 +8678,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "rush_yds",
-     "mean": 30.4,
+     "mean": 30.3,
      "sd": 22.4,
-     "mingus": 37.5,
-     "sleeper": 23.2,
+     "mingus": 37.4,
+     "sleeper": 23.1,
      "line": 26.5,
-     "p_over": 0.4519,
+     "p_over": 0.4494,
      "inj": null
     },
     {
@@ -8695,8 +8695,8 @@
      "st": "rec_yds",
      "mean": 41.3,
      "sd": 36.3,
-     "mingus": 38.6,
-     "sleeper": 44.0,
+     "mingus": 38.3,
+     "sleeper": 44.2,
      "line": 39.5,
      "p_over": 0.3747,
      "inj": null
@@ -8710,7 +8710,7 @@
      "st": "rec",
      "mean": 3.7,
      "sd": 2.8,
-     "mingus": 3.5,
+     "mingus": 3.4,
      "sleeper": 4.0,
      "line": 3.5,
      "p_over": 0.3998,
@@ -8723,12 +8723,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rec_yds",
-     "mean": 17.9,
-     "sd": 21.2,
+     "mean": 18.0,
+     "sd": 21.3,
      "mingus": 29.2,
-     "sleeper": 6.7,
+     "sleeper": 6.8,
      "line": 37.5,
-     "p_over": 0.1042,
+     "p_over": 0.1052,
      "inj": null
     },
     {
@@ -8753,12 +8753,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "rec_yds",
-     "mean": 19.1,
+     "mean": 19.2,
      "sd": 18.2,
-     "mingus": 21.1,
-     "sleeper": 17.2,
+     "mingus": 21.0,
+     "sleeper": 17.3,
      "line": 15.5,
-     "p_over": 0.4435,
+     "p_over": 0.4471,
      "inj": null
     },
     {
@@ -8783,12 +8783,12 @@
      "team": "JAX",
      "opp": "PIT",
      "st": "rush_yds",
-     "mean": 52.0,
-     "sd": 37.9,
-     "mingus": 57.7,
-     "sleeper": 46.2,
+     "mean": 51.7,
+     "sd": 37.8,
+     "mingus": 57.6,
+     "sleeper": 45.9,
      "line": 64.5,
-     "p_over": 0.2558,
+     "p_over": 0.253,
      "inj": "Questionable"
     },
     {
@@ -8800,8 +8800,8 @@
      "st": "rec_yds",
      "mean": 39.2,
      "sd": 33.7,
-     "mingus": 35.4,
-     "sleeper": 42.9,
+     "mingus": 35.3,
+     "sleeper": 43.1,
      "line": 25.5,
      "p_over": 0.5816,
      "inj": null
@@ -8828,12 +8828,12 @@
      "team": "PIT",
      "opp": "JAX",
      "st": "rec_yds",
-     "mean": 32.9,
-     "sd": 33.0,
+     "mean": 33.3,
+     "sd": 33.2,
      "mingus": 34.6,
-     "sleeper": 31.3,
+     "sleeper": 31.9,
      "line": 35.5,
-     "p_over": 0.3056,
+     "p_over": 0.3112,
      "inj": null
     },
     {
@@ -8859,7 +8859,7 @@
      "pos": "RB",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.4777,
+     "p": 0.4745,
      "inj": "Questionable"
     },
     {
@@ -8868,7 +8868,7 @@
      "pos": "WR",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.36,
+     "p": 0.3571,
      "inj": "Out"
     },
     {
@@ -8877,7 +8877,7 @@
      "pos": "RB",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.3048,
+     "p": 0.3092,
      "inj": null
     },
     {
@@ -8886,7 +8886,7 @@
      "pos": "WR",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.2813,
+     "p": 0.2787,
      "inj": null
     },
     {
@@ -8895,7 +8895,7 @@
      "pos": "RB",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.2234,
+     "p": 0.2212,
      "inj": null
     },
     {
@@ -8904,7 +8904,7 @@
      "pos": "RB",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.2016,
+     "p": 0.1996,
      "inj": null
     },
     {
@@ -8913,16 +8913,7 @@
      "pos": "TE",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.1925,
-     "inj": null
-    },
-    {
-     "pid": "00-0041100",
-     "name": "Josh Cameron",
-     "pos": "WR",
-     "team": "JAX",
-     "opp": "PIT",
-     "p": 0.176,
+     "p": 0.1905,
      "inj": null
     },
     {
@@ -8931,7 +8922,16 @@
      "pos": "WR",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.172,
+     "p": 0.1749,
+     "inj": null
+    },
+    {
+     "pid": "00-0041100",
+     "name": "Josh Cameron",
+     "pos": "WR",
+     "team": "JAX",
+     "opp": "PIT",
+     "p": 0.1741,
      "inj": null
     },
     {
@@ -8940,7 +8940,7 @@
      "pos": "TE",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.1672,
+     "p": 0.1701,
      "inj": null
     },
     {
@@ -8949,7 +8949,7 @@
      "pos": "WR",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.1608,
+     "p": 0.1591,
      "inj": null
     },
     {
@@ -8958,7 +8958,7 @@
      "pos": "RB",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.1541,
+     "p": 0.1567,
      "inj": "Questionable"
     },
     {
@@ -8967,16 +8967,7 @@
      "pos": "QB",
      "team": "JAX",
      "opp": "PIT",
-     "p": 0.1525,
-     "inj": null
-    },
-    {
-     "pid": "00-0032104",
-     "name": "Ameer Abdullah",
-     "pos": "RB",
-     "team": "JAX",
-     "opp": "PIT",
-     "p": 0.1448,
+     "p": 0.1509,
      "inj": null
     },
     {
@@ -8985,7 +8976,16 @@
      "pos": "WR",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.1417,
+     "p": 0.1442,
+     "inj": null
+    },
+    {
+     "pid": "00-0032104",
+     "name": "Ameer Abdullah",
+     "pos": "RB",
+     "team": "JAX",
+     "opp": "PIT",
+     "p": 0.1432,
      "inj": null
     },
     {
@@ -8994,7 +8994,7 @@
      "pos": "TE",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.1266,
+     "p": 0.1289,
      "inj": null
     },
     {
@@ -9003,7 +9003,7 @@
      "pos": "WR",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.1177,
+     "p": 0.1199,
      "inj": null
     },
     {
@@ -9012,7 +9012,7 @@
      "pos": "WR",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.1162,
+     "p": 0.1183,
      "inj": null
     },
     {
@@ -9021,7 +9021,7 @@
      "pos": "WR",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.0993,
+     "p": 0.1011,
      "inj": null
     },
     {
@@ -9030,7 +9030,7 @@
      "pos": "QB",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.0857,
+     "p": 0.0873,
      "inj": null
     },
     {
@@ -9039,7 +9039,7 @@
      "pos": "QB",
      "team": "PIT",
      "opp": "JAX",
-     "p": 0.082,
+     "p": 0.0835,
      "inj": "Out"
     }
    ]
