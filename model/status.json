@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T02:43+00:00",
+ "checked": "2026-12-18T18:01+00:00",
  "settings": {
   "state": "current"
  },
@@ -7,7 +7,7 @@
   "week": 15,
   "state": "saved",
   "games": 15,
-  "rows": 390
+  "rows": 392
  },
  "scored_weeks": [
   "8",
@@ -16,7 +16,8 @@
   "11",
   "12",
   "13",
-  "14"
+  "14",
+  "15"
  ],
  "tuning": {
   "week": 14,

@@ -1880,6 +1880,166 @@
      "opp": "BAL"
     }
    ]
+  },
+  "15": {
+   "n": 22,
+   "brier": 0.2653,
+   "coin": 0.25,
+   "by_stat": {
+    "pass_yds": {
+     "n": 2,
+     "mae": 68.25,
+     "bias_pct": -28.3,
+     "brier": 0.1874,
+     "coin": 0.25
+    },
+    "rush_yds": {
+     "n": 4,
+     "mae": 16.25,
+     "bias_pct": 34.8,
+     "brier": 0.1429,
+     "coin": 0.25
+    },
+    "rec_yds": {
+     "n": 8,
+     "mae": 29.48,
+     "bias_pct": -24.5,
+     "brier": 0.3237,
+     "coin": 0.25
+    },
+    "rec": {
+     "n": 8,
+     "mae": 1.55,
+     "bias_pct": -22.4,
+     "brier": 0.2875,
+     "coin": 0.25
+    }
+   },
+   "sources": {
+    "n": 22,
+    "ours": 40.6,
+    "sleeper": 32.4,
+    "blend": 36.3
+   },
+   "days": {
+    "2026-12-17": {
+     "n": 22,
+     "brier": 0.2653,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 2,
+       "mae": 68.25,
+       "bias_pct": -28.3,
+       "brier": 0.1874,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 4,
+       "mae": 16.25,
+       "bias_pct": 34.8,
+       "brier": 0.1429,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 8,
+       "mae": 29.48,
+       "bias_pct": -24.5,
+       "brier": 0.3237,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 8,
+       "mae": 1.55,
+       "bias_pct": -22.4,
+       "brier": 0.2875,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 22,
+      "ours": 40.6,
+      "sleeper": 32.4,
+      "blend": 36.3
+     },
+     "slot": "TNF",
+     "games": 1
+    }
+   },
+   "complete": false,
+   "td": {
+    "n": 19,
+    "brier": 0.1373,
+    "flat": 0.1662,
+    "avg_p": 0.24,
+    "rate": 0.211,
+    "calib": {
+     "0.1": [
+      9,
+      0.153,
+      0.111
+     ],
+     "0.2": [
+      5,
+      0.231,
+      0.2
+     ],
+     "0.3": [
+      4,
+      0.351,
+      0.25
+     ],
+     "0.6": [
+      1,
+      0.621,
+      1.0
+     ]
+    }
+   },
+   "misses": [
+    {
+     "name": "Quentin Johnston",
+     "st": "rec",
+     "mean": 2.5,
+     "actual": 6.0,
+     "opp": "SF"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "st": "rec_yds",
+     "mean": 37.6,
+     "actual": 113.0,
+     "opp": "LAC"
+    },
+    {
+     "name": "Justin Herbert",
+     "st": "pass_yds",
+     "mean": 201.3,
+     "actual": 291.0,
+     "opp": "SF"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "st": "rec",
+     "mean": 4.0,
+     "actual": 7.0,
+     "opp": "LAC"
+    },
+    {
+     "name": "David Njoku",
+     "st": "rec_yds",
+     "mean": 24.6,
+     "actual": 48.0,
+     "opp": "SF"
+    },
+    {
+     "name": "Justin Herbert",
+     "st": "rush_yds",
+     "mean": 24.4,
+     "actual": 8.0,
+     "opp": "SF"
+    }
+   ]
   }
  }
 }
