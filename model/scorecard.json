@@ -1882,44 +1882,44 @@
    ]
   },
   "15": {
-   "n": 22,
-   "brier": 0.2653,
+   "n": 63,
+   "brier": 0.266,
    "coin": 0.25,
    "by_stat": {
     "pass_yds": {
-     "n": 2,
-     "mae": 68.25,
-     "bias_pct": -28.3,
-     "brier": 0.1874,
+     "n": 7,
+     "mae": 76.07,
+     "bias_pct": -19.1,
+     "brier": 0.2163,
      "coin": 0.25
     },
     "rush_yds": {
-     "n": 4,
-     "mae": 16.25,
-     "bias_pct": 34.8,
-     "brier": 0.1429,
+     "n": 12,
+     "mae": 11.57,
+     "bias_pct": 15.6,
+     "brier": 0.1514,
      "coin": 0.25
     },
     "rec_yds": {
-     "n": 8,
-     "mae": 29.48,
-     "bias_pct": -24.5,
-     "brier": 0.3237,
+     "n": 22,
+     "mae": 29.76,
+     "bias_pct": -23.7,
+     "brier": 0.3172,
      "coin": 0.25
     },
     "rec": {
-     "n": 8,
-     "mae": 1.55,
-     "bias_pct": -22.4,
-     "brier": 0.2875,
+     "n": 22,
+     "mae": 1.26,
+     "bias_pct": -7.6,
+     "brier": 0.2931,
      "coin": 0.25
     }
    },
    "sources": {
-    "n": 22,
-    "ours": 40.6,
-    "sleeper": 32.4,
-    "blend": 36.3
+    "n": 62,
+    "ours": 36.3,
+    "sleeper": 33.7,
+    "blend": 33.6
    },
    "days": {
     "2026-12-17": {
@@ -1964,39 +1964,104 @@
      },
      "slot": "TNF",
      "games": 1
+    },
+    "2026-12-19": {
+     "n": 41,
+     "brier": 0.2664,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 5,
+       "mae": 79.2,
+       "bias_pct": -14.7,
+       "brier": 0.2279,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 8,
+       "mae": 9.22,
+       "bias_pct": 7.0,
+       "brier": 0.1556,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 14,
+       "mae": 29.92,
+       "bias_pct": -23.3,
+       "brier": 0.3135,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 14,
+       "mae": 1.09,
+       "bias_pct": 0.6,
+       "brier": 0.2963,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 40,
+      "ours": 34.1,
+      "sleeper": 34.3,
+      "blend": 32.2
+     },
+     "slot": "Saturday",
+     "games": 2
     }
    },
    "complete": false,
    "td": {
-    "n": 19,
-    "brier": 0.1373,
-    "flat": 0.1662,
-    "avg_p": 0.24,
-    "rate": 0.211,
+    "n": 52,
+    "brier": 0.185,
+    "flat": 0.2053,
+    "avg_p": 0.242,
+    "rate": 0.288,
     "calib": {
+     "0.0": [
+      6,
+      0.088,
+      0.167
+     ],
      "0.1": [
-      9,
-      0.153,
-      0.111
+      20,
+      0.158,
+      0.15
      ],
      "0.2": [
-      5,
-      0.231,
-      0.2
+      11,
+      0.243,
+      0.273
      ],
      "0.3": [
-      4,
-      0.351,
-      0.25
+      9,
+      0.341,
+      0.444
+     ],
+     "0.4": [
+      2,
+      0.438,
+      1.0
+     ],
+     "0.5": [
+      2,
+      0.518,
+      0.5
      ],
      "0.6": [
-      1,
-      0.621,
-      1.0
+      2,
+      0.631,
+      0.5
      ]
     }
    },
    "misses": [
+    {
+     "name": "Tanner McKee",
+     "st": "pass_yds",
+     "mean": 142.5,
+     "actual": 19.0,
+     "opp": "SEA"
+    },
     {
      "name": "Quentin Johnston",
      "st": "rec",
@@ -2012,31 +2077,24 @@
      "opp": "LAC"
     },
     {
+     "name": "Caleb Williams",
+     "st": "pass_yds",
+     "mean": 251.8,
+     "actual": 391.0,
+     "opp": "BUF"
+    },
+    {
+     "name": "Khalil Shakir",
+     "st": "rec_yds",
+     "mean": 60.3,
+     "actual": 130.0,
+     "opp": "CHI"
+    },
+    {
      "name": "Justin Herbert",
      "st": "pass_yds",
      "mean": 201.3,
      "actual": 291.0,
-     "opp": "SF"
-    },
-    {
-     "name": "Christian McCaffrey",
-     "st": "rec",
-     "mean": 4.0,
-     "actual": 7.0,
-     "opp": "LAC"
-    },
-    {
-     "name": "David Njoku",
-     "st": "rec_yds",
-     "mean": 24.6,
-     "actual": 48.0,
-     "opp": "SF"
-    },
-    {
-     "name": "Justin Herbert",
-     "st": "rush_yds",
-     "mean": 24.4,
-     "actual": 8.0,
      "opp": "SF"
     }
    ]
