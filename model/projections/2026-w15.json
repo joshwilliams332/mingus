@@ -8922,7 +8922,7 @@
    ]
   },
   "2026_15_NE_KC": {
-   "saved": "2026-12-21T02:39+00:00",
+   "saved": "2026-12-21T21:36+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -8964,7 +8964,7 @@
      "st": "rec_yds",
      "mean": 31.0,
      "sd": 25.5,
-     "mingus": 35.2,
+     "mingus": 35.1,
      "sleeper": 26.9,
      "line": 38.5,
      "p_over": 0.2544,
@@ -9024,7 +9024,7 @@
      "st": "pass_yds",
      "mean": 254.8,
      "sd": 87.5,
-     "mingus": 264.1,
+     "mingus": 264.0,
      "sleeper": 245.6,
      "line": 264.5,
      "p_over": 0.4559,
@@ -9174,7 +9174,7 @@
      "st": "rush_yds",
      "mean": 95.0,
      "sd": 71.3,
-     "mingus": 86.5,
+     "mingus": 86.4,
      "sleeper": 103.5,
      "line": 99.5,
      "p_over": 0.3433,
@@ -9384,7 +9384,7 @@
      "st": "rec_yds",
      "mean": 25.3,
      "sd": 27.8,
-     "mingus": 31.0,
+     "mingus": 30.9,
      "sleeper": 19.7,
      "line": 32.5,
      "p_over": 0.2338,
@@ -9427,12 +9427,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "pass_yds",
-     "mean": 153.5,
+     "mean": 153.4,
      "sd": 77.6,
      "mingus": 151.4,
      "sleeper": 155.5,
      "line": 124.5,
-     "p_over": 0.6457,
+     "p_over": 0.6452,
      "inj": "Questionable"
     }
    ],
