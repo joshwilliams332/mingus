@@ -8922,7 +8922,7 @@
    ]
   },
   "2026_15_NE_KC": {
-   "saved": "2026-12-20T18:46+00:00",
+   "saved": "2026-12-21T02:39+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -8932,12 +8932,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "rec_yds",
-     "mean": 58.1,
-     "sd": 46.0,
-     "mingus": 58.1,
-     "sleeper": 58.1,
+     "mean": 57.9,
+     "sd": 45.9,
+     "mingus": 58.0,
+     "sleeper": 57.9,
      "line": 59.5,
-     "p_over": 0.3509,
+     "p_over": 0.3489,
      "inj": null
     },
     {
@@ -8962,12 +8962,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec_yds",
-     "mean": 31.3,
-     "sd": 25.6,
-     "mingus": 35.1,
-     "sleeper": 27.4,
+     "mean": 31.0,
+     "sd": 25.5,
+     "mingus": 35.2,
+     "sleeper": 26.9,
      "line": 38.5,
-     "p_over": 0.2588,
+     "p_over": 0.2544,
      "inj": null
     },
     {
@@ -8977,12 +8977,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec",
-     "mean": 3.1,
+     "mean": 3.0,
      "sd": 2.2,
      "mingus": 3.1,
-     "sleeper": 3.0,
+     "sleeper": 2.9,
      "line": 3.5,
-     "p_over": 0.3053,
+     "p_over": 0.2867,
      "inj": null
     },
     {
@@ -8992,12 +8992,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec_yds",
-     "mean": 35.8,
-     "sd": 31.2,
-     "mingus": 38.5,
-     "sleeper": 33.1,
+     "mean": 35.5,
+     "sd": 31.0,
+     "mingus": 38.6,
+     "sleeper": 32.4,
      "line": 42.5,
-     "p_over": 0.2729,
+     "p_over": 0.2691,
      "inj": null
     },
     {
@@ -9007,12 +9007,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec",
-     "mean": 3.1,
-     "sd": 2.3,
+     "mean": 3.0,
+     "sd": 2.2,
      "mingus": 3.3,
-     "sleeper": 2.9,
+     "sleeper": 2.8,
      "line": 3.5,
-     "p_over": 0.3035,
+     "p_over": 0.2867,
      "inj": null
     },
     {
@@ -9022,12 +9022,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "pass_yds",
-     "mean": 255.4,
-     "sd": 87.7,
-     "mingus": 264.5,
-     "sleeper": 246.3,
+     "mean": 254.8,
+     "sd": 87.5,
+     "mingus": 264.1,
+     "sleeper": 245.6,
      "line": 264.5,
-     "p_over": 0.4587,
+     "p_over": 0.4559,
      "inj": null
     },
     {
@@ -9038,11 +9038,11 @@
      "opp": "KC",
      "st": "rec_yds",
      "mean": 35.0,
-     "sd": 30.2,
+     "sd": 30.3,
      "mingus": 35.0,
      "sleeper": null,
      "line": 32.5,
-     "p_over": 0.3922,
+     "p_over": 0.3917,
      "inj": "Out"
     },
     {
@@ -9067,13 +9067,13 @@
      "team": "NE",
      "opp": "KC",
      "st": "rush_yds",
-     "mean": 57.9,
-     "sd": 42.9,
-     "mingus": 56.2,
-     "sleeper": 59.7,
+     "mean": 58.9,
+     "sd": 43.4,
+     "mingus": 56.1,
+     "sleeper": 61.7,
      "line": 49.5,
-     "p_over": 0.4626,
-     "inj": "Limited"
+     "p_over": 0.474,
+     "inj": null
     },
     {
      "pid": "00-0036875",
@@ -9082,13 +9082,13 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec_yds",
-     "mean": 19.2,
+     "mean": 19.0,
      "sd": 25.6,
      "mingus": 22.1,
-     "sleeper": 16.2,
+     "sleeper": 15.9,
      "line": 24.5,
-     "p_over": 0.2277,
-     "inj": "Limited"
+     "p_over": 0.2241,
+     "inj": null
     },
     {
      "pid": "00-0036875",
@@ -9103,7 +9103,7 @@
      "sleeper": 2.8,
      "line": 3.5,
      "p_over": 0.2689,
-     "inj": "Limited"
+     "inj": null
     },
     {
      "pid": "00-0037816",
@@ -9112,12 +9112,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec_yds",
-     "mean": 32.8,
-     "sd": 32.7,
+     "mean": 32.5,
+     "sd": 32.5,
      "mingus": 33.9,
-     "sleeper": 31.7,
+     "sleeper": 31.1,
      "line": 43.5,
-     "p_over": 0.2251,
+     "p_over": 0.2217,
      "inj": null
     },
     {
@@ -9128,11 +9128,11 @@
      "opp": "KC",
      "st": "rec",
      "mean": 2.2,
-     "sd": 2.1,
+     "sd": 2.0,
      "mingus": 2.2,
-     "sleeper": 2.2,
+     "sleeper": 2.1,
      "line": 2.5,
-     "p_over": 0.2873,
+     "p_over": 0.2902,
      "inj": null
     },
     {
@@ -9172,12 +9172,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "rush_yds",
-     "mean": 93.8,
-     "sd": 70.7,
-     "mingus": 86.7,
-     "sleeper": 101.0,
+     "mean": 95.0,
+     "sd": 71.3,
+     "mingus": 86.5,
+     "sleeper": 103.5,
      "line": 99.5,
-     "p_over": 0.336,
+     "p_over": 0.3433,
      "inj": null
     },
     {
@@ -9187,12 +9187,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "rec_yds",
-     "mean": 22.5,
+     "mean": 22.4,
      "sd": 21.9,
      "mingus": 24.0,
-     "sleeper": 20.9,
+     "sleeper": 20.8,
      "line": 22.5,
-     "p_over": 0.3416,
+     "p_over": 0.3391,
      "inj": null
     },
     {
@@ -9217,13 +9217,13 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec_yds",
-     "mean": 35.6,
-     "sd": 37.0,
+     "mean": 35.3,
+     "sd": 36.9,
      "mingus": 41.0,
-     "sleeper": 30.2,
+     "sleeper": 29.6,
      "line": 44.5,
-     "p_over": 0.2455,
-     "inj": "Limited"
+     "p_over": 0.2422,
+     "inj": "Questionable"
     },
     {
      "pid": "00-0038621",
@@ -9238,7 +9238,7 @@
      "sleeper": 2.4,
      "line": 3.5,
      "p_over": 0.2356,
-     "inj": "Limited"
+     "inj": "Questionable"
     },
     {
      "pid": "00-0038997",
@@ -9247,12 +9247,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "rec_yds",
-     "mean": 45.2,
+     "mean": 45.1,
      "sd": 36.9,
-     "mingus": 44.1,
-     "sleeper": 46.3,
+     "mingus": 44.0,
+     "sleeper": 46.2,
      "line": 41.5,
-     "p_over": 0.406,
+     "p_over": 0.4045,
      "inj": null
     },
     {
@@ -9278,11 +9278,11 @@
      "opp": "NE",
      "st": "rec_yds",
      "mean": 49.9,
-     "sd": 41.5,
-     "mingus": 50.4,
-     "sleeper": 49.5,
+     "sd": 41.4,
+     "mingus": 50.3,
+     "sleeper": 49.4,
      "line": 52.5,
-     "p_over": 0.3327,
+     "p_over": 0.3329,
      "inj": null
     },
     {
@@ -9292,12 +9292,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "rec",
-     "mean": 4.1,
+     "mean": 4.0,
      "sd": 2.9,
      "mingus": 4.2,
-     "sleeper": 3.9,
+     "sleeper": 3.8,
      "line": 4.5,
-     "p_over": 0.3211,
+     "p_over": 0.3064,
      "inj": null
     },
     {
@@ -9307,13 +9307,13 @@
      "team": "NE",
      "opp": "KC",
      "st": "pass_yds",
-     "mean": 170.7,
+     "mean": 170.8,
      "sd": 84.6,
-     "mingus": 170.7,
+     "mingus": 170.8,
      "sleeper": null,
      "line": 233.5,
-     "p_over": 0.2289,
-     "inj": "DNP"
+     "p_over": 0.2293,
+     "inj": "Out"
     },
     {
      "pid": "00-0039894",
@@ -9324,7 +9324,7 @@
      "st": "rec_yds",
      "mean": 24.5,
      "sd": 27.6,
-     "mingus": 29.5,
+     "mingus": 29.4,
      "sleeper": 19.5,
      "line": 28.5,
      "p_over": 0.2677,
@@ -9352,12 +9352,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rush_yds",
-     "mean": 19.3,
-     "sd": 20.4,
+     "mean": 23.4,
+     "sd": 21.9,
      "mingus": 29.1,
-     "sleeper": 9.5,
+     "sleeper": 17.8,
      "line": 24.5,
-     "p_over": 0.2393,
+     "p_over": 0.3247,
      "inj": null
     },
     {
@@ -9367,12 +9367,12 @@
      "team": "KC",
      "opp": "NE",
      "st": "rush_yds",
-     "mean": 26.2,
+     "mean": 26.4,
      "sd": 35.7,
-     "mingus": 33.4,
-     "sleeper": 19.0,
+     "mingus": 33.3,
+     "sleeper": 19.5,
      "line": 30.5,
-     "p_over": 0.2544,
+     "p_over": 0.2574,
      "inj": null
     },
     {
@@ -9382,12 +9382,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec_yds",
-     "mean": 25.5,
-     "sd": 27.9,
-     "mingus": 30.9,
-     "sleeper": 20.1,
+     "mean": 25.3,
+     "sd": 27.8,
+     "mingus": 31.0,
+     "sleeper": 19.7,
      "line": 32.5,
-     "p_over": 0.2367,
+     "p_over": 0.2338,
      "inj": null
     },
     {
@@ -9397,12 +9397,12 @@
      "team": "NE",
      "opp": "KC",
      "st": "rec",
-     "mean": 2.0,
+     "mean": 1.9,
      "sd": 1.6,
      "mingus": 2.3,
-     "sleeper": 1.7,
+     "sleeper": 1.6,
      "line": 2.5,
-     "p_over": 0.2518,
+     "p_over": 0.2294,
      "inj": null
     },
     {
@@ -9412,13 +9412,13 @@
      "team": "NE",
      "opp": "KC",
      "st": "rush_yds",
-     "mean": 19.8,
-     "sd": 20.5,
+     "mean": 27.3,
+     "sd": 24.3,
      "mingus": 27.3,
-     "sleeper": 12.3,
+     "sleeper": null,
      "line": 33.5,
-     "p_over": 0.1485,
-     "inj": "Limited"
+     "p_over": 0.2579,
+     "inj": "Questionable"
     },
     {
      "pid": "00-0038476",
@@ -9427,13 +9427,13 @@
      "team": "NE",
      "opp": "KC",
      "st": "pass_yds",
-     "mean": 154.9,
-     "sd": 77.9,
-     "mingus": 151.3,
-     "sleeper": 158.6,
+     "mean": 153.5,
+     "sd": 77.6,
+     "mingus": 151.4,
+     "sleeper": 155.5,
      "line": 124.5,
-     "p_over": 0.6518,
-     "inj": "Limited"
+     "p_over": 0.6457,
+     "inj": "Questionable"
     }
    ],
    "td": [
@@ -9443,7 +9443,7 @@
      "pos": "RB",
      "team": "KC",
      "opp": "NE",
-     "p": 0.6231,
+     "p": 0.6214,
      "inj": null
     },
     {
@@ -9452,7 +9452,7 @@
      "pos": "TE",
      "team": "KC",
      "opp": "NE",
-     "p": 0.3086,
+     "p": 0.3065,
      "inj": null
     },
     {
@@ -9461,8 +9461,8 @@
      "pos": "RB",
      "team": "NE",
      "opp": "KC",
-     "p": 0.3059,
-     "inj": "Limited"
+     "p": 0.3039,
+     "inj": null
     },
     {
      "pid": "00-0041013",
@@ -9470,7 +9470,7 @@
      "pos": "RB",
      "team": "KC",
      "opp": "NE",
-     "p": 0.2845,
+     "p": 0.2825,
      "inj": null
     },
     {
@@ -9479,7 +9479,7 @@
      "pos": "WR",
      "team": "KC",
      "opp": "NE",
-     "p": 0.2389,
+     "p": 0.2371,
      "inj": null
     },
     {
@@ -9488,7 +9488,7 @@
      "pos": "WR",
      "team": "KC",
      "opp": "NE",
-     "p": 0.2263,
+     "p": 0.2246,
      "inj": null
     },
     {
@@ -9497,7 +9497,7 @@
      "pos": "WR",
      "team": "KC",
      "opp": "NE",
-     "p": 0.2259,
+     "p": 0.2242,
      "inj": "Out"
     },
     {
@@ -9506,7 +9506,7 @@
      "pos": "WR",
      "team": "KC",
      "opp": "NE",
-     "p": 0.1857,
+     "p": 0.1842,
      "inj": null
     },
     {
@@ -9515,7 +9515,7 @@
      "pos": "WR",
      "team": "KC",
      "opp": "NE",
-     "p": 0.1679,
+     "p": 0.1666,
      "inj": null
     },
     {
@@ -9524,7 +9524,7 @@
      "pos": "TE",
      "team": "KC",
      "opp": "NE",
-     "p": 0.1636,
+     "p": 0.1623,
      "inj": null
     },
     {
@@ -9533,7 +9533,7 @@
      "pos": "WR",
      "team": "NE",
      "opp": "KC",
-     "p": 0.1377,
+     "p": 0.1366,
      "inj": null
     },
     {
@@ -9542,7 +9542,7 @@
      "pos": "QB",
      "team": "KC",
      "opp": "NE",
-     "p": 0.1376,
+     "p": 0.1365,
      "inj": null
     },
     {
@@ -9551,7 +9551,7 @@
      "pos": "WR",
      "team": "NE",
      "opp": "KC",
-     "p": 0.135,
+     "p": 0.1339,
      "inj": "Out"
     },
     {
@@ -9560,7 +9560,7 @@
      "pos": "TE",
      "team": "NE",
      "opp": "KC",
-     "p": 0.1206,
+     "p": 0.1196,
      "inj": null
     },
     {
@@ -9569,7 +9569,7 @@
      "pos": "WR",
      "team": "NE",
      "opp": "KC",
-     "p": 0.1169,
+     "p": 0.1159,
      "inj": null
     },
     {
@@ -9578,8 +9578,8 @@
      "pos": "WR",
      "team": "NE",
      "opp": "KC",
-     "p": 0.1162,
-     "inj": "Limited"
+     "p": 0.1152,
+     "inj": "Questionable"
     },
     {
      "pid": "00-0041395",
@@ -9587,7 +9587,7 @@
      "pos": "TE",
      "team": "NE",
      "opp": "KC",
-     "p": 0.1087,
+     "p": 0.1077,
      "inj": null
     },
     {
@@ -9596,8 +9596,8 @@
      "pos": "RB",
      "team": "NE",
      "opp": "KC",
-     "p": 0.1056,
-     "inj": "Limited"
+     "p": 0.1047,
+     "inj": "Questionable"
     },
     {
      "pid": "00-0039851",
@@ -9605,8 +9605,8 @@
      "pos": "QB",
      "team": "NE",
      "opp": "KC",
-     "p": 0.0967,
-     "inj": "DNP"
+     "p": 0.0959,
+     "inj": "Out"
     },
     {
      "pid": "00-0040563",
@@ -9614,7 +9614,7 @@
      "pos": "WR",
      "team": "NE",
      "opp": "KC",
-     "p": 0.0894,
+     "p": 0.0886,
      "inj": null
     },
     {
@@ -9623,7 +9623,7 @@
      "pos": "RB",
      "team": "NE",
      "opp": "KC",
-     "p": 0.086,
+     "p": 0.0852,
      "inj": null
     },
     {
@@ -9632,8 +9632,8 @@
      "pos": "QB",
      "team": "NE",
      "opp": "KC",
-     "p": 0.0727,
-     "inj": "Limited"
+     "p": 0.072,
+     "inj": "Questionable"
     }
    ]
   }
