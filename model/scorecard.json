@@ -2189,6 +2189,166 @@
      "opp": "LAC"
     }
    ]
+  },
+  "16": {
+   "n": 18,
+   "brier": 0.1576,
+   "coin": 0.25,
+   "by_stat": {
+    "pass_yds": {
+     "n": 1,
+     "mae": 129.8,
+     "bias_pct": 53.2,
+     "brier": 0.1584,
+     "coin": 0.25
+    },
+    "rush_yds": {
+     "n": 1,
+     "mae": 21.8,
+     "bias_pct": -47.2,
+     "brier": 0.2681,
+     "coin": 0.25
+    },
+    "rec_yds": {
+     "n": 8,
+     "mae": 24.05,
+     "bias_pct": 35.1,
+     "brier": 0.1378,
+     "coin": 0.25
+    },
+    "rec": {
+     "n": 8,
+     "mae": 1.41,
+     "bias_pct": 9.4,
+     "brier": 0.1635,
+     "coin": 0.25
+    }
+   },
+   "sources": {
+    "n": 18,
+    "ours": 94.9,
+    "sleeper": 78.7,
+    "blend": 86.0
+   },
+   "days": {
+    "2026-12-24": {
+     "n": 18,
+     "brier": 0.1576,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 1,
+       "mae": 129.8,
+       "bias_pct": 53.2,
+       "brier": 0.1584,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 1,
+       "mae": 21.8,
+       "bias_pct": -47.2,
+       "brier": 0.2681,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 8,
+       "mae": 24.05,
+       "bias_pct": 35.1,
+       "brier": 0.1378,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 8,
+       "mae": 1.41,
+       "bias_pct": 9.4,
+       "brier": 0.1635,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 18,
+      "ours": 94.9,
+      "sleeper": 78.7,
+      "blend": 86.0
+     },
+     "slot": "TNF",
+     "games": 1
+    }
+   },
+   "complete": false,
+   "td": {
+    "n": 14,
+    "brier": 0.1328,
+    "flat": 0.1224,
+    "avg_p": 0.162,
+    "rate": 0.143,
+    "calib": {
+     "0.0": [
+      4,
+      0.086,
+      0.25
+     ],
+     "0.1": [
+      6,
+      0.147,
+      0.167
+     ],
+     "0.2": [
+      3,
+      0.246,
+      0.0
+     ],
+     "0.3": [
+      1,
+      0.306,
+      0.0
+     ]
+    }
+   },
+   "misses": [
+    {
+     "name": "Marvin Harrison Jr.",
+     "st": "rec",
+     "mean": 2.5,
+     "actual": 6.0,
+     "opp": "PHI"
+    },
+    {
+     "name": "C.J. Stroud",
+     "st": "pass_yds",
+     "mean": 243.8,
+     "actual": 114.0,
+     "opp": "PHI"
+    },
+    {
+     "name": "Nico Collins",
+     "st": "rec_yds",
+     "mean": 64.0,
+     "actual": 8.0,
+     "opp": "PHI"
+    },
+    {
+     "name": "Marvin Harrison Jr.",
+     "st": "rec_yds",
+     "mean": 34.6,
+     "actual": 66.0,
+     "opp": "PHI"
+    },
+    {
+     "name": "Dalton Schultz",
+     "st": "rec",
+     "mean": 3.1,
+     "actual": 0.0,
+     "opp": "PHI"
+    },
+    {
+     "name": "Xavier Hutchinson",
+     "st": "rec_yds",
+     "mean": 35.8,
+     "actual": 5.0,
+     "opp": "PHI"
+    }
+   ]
   }
  }
 }
