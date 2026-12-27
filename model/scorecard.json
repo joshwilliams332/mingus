@@ -2191,44 +2191,44 @@
    ]
   },
   "16": {
-   "n": 18,
-   "brier": 0.1576,
+   "n": 83,
+   "brier": 0.2192,
    "coin": 0.25,
    "by_stat": {
     "pass_yds": {
-     "n": 1,
-     "mae": 129.8,
-     "bias_pct": 53.2,
-     "brier": 0.1584,
+     "n": 7,
+     "mae": 61.67,
+     "bias_pct": 10.4,
+     "brier": 0.1955,
      "coin": 0.25
     },
     "rush_yds": {
-     "n": 1,
-     "mae": 21.8,
-     "bias_pct": -47.2,
-     "brier": 0.2681,
+     "n": 10,
+     "mae": 25.21,
+     "bias_pct": 14.3,
+     "brier": 0.1977,
      "coin": 0.25
     },
     "rec_yds": {
-     "n": 8,
-     "mae": 24.05,
-     "bias_pct": 35.1,
-     "brier": 0.1378,
+     "n": 33,
+     "mae": 23.07,
+     "bias_pct": 8.0,
+     "brier": 0.226,
      "coin": 0.25
     },
     "rec": {
-     "n": 8,
-     "mae": 1.41,
-     "bias_pct": 9.4,
-     "brier": 0.1635,
+     "n": 33,
+     "mae": 1.67,
+     "bias_pct": -7.5,
+     "brier": 0.2239,
      "coin": 0.25
     }
    },
    "sources": {
-    "n": 18,
-    "ours": 94.9,
-    "sleeper": 78.7,
-    "blend": 86.0
+    "n": 83,
+    "ours": 44.4,
+    "sleeper": 44.5,
+    "blend": 43.8
    },
    "days": {
     "2026-12-24": {
@@ -2273,39 +2273,113 @@
      },
      "slot": "TNF",
      "games": 1
+    },
+    "2026-12-25": {
+     "n": 65,
+     "brier": 0.2363,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 6,
+       "mae": 50.32,
+       "bias_pct": 2.9,
+       "brier": 0.2017,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 9,
+       "mae": 25.59,
+       "bias_pct": 19.5,
+       "brier": 0.1899,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 25,
+       "mae": 22.75,
+       "bias_pct": 0.3,
+       "brier": 0.2543,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 25,
+       "mae": 1.75,
+       "bias_pct": -12.5,
+       "brier": 0.2433,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 65,
+      "ours": 37.5,
+      "sleeper": 39.8,
+      "blend": 38.0
+     },
+     "slot": "Friday",
+     "games": 3
     }
    },
    "complete": false,
    "td": {
-    "n": 14,
-    "brier": 0.1328,
-    "flat": 0.1224,
-    "avg_p": 0.162,
-    "rate": 0.143,
+    "n": 58,
+    "brier": 0.1604,
+    "flat": 0.1739,
+    "avg_p": 0.229,
+    "rate": 0.224,
     "calib": {
      "0.0": [
-      4,
-      0.086,
-      0.25
+      5,
+      0.084,
+      0.2
      ],
      "0.1": [
-      6,
-      0.147,
-      0.167
+      24,
+      0.15,
+      0.083
      ],
      "0.2": [
-      3,
-      0.246,
-      0.0
+      15,
+      0.249,
+      0.267
      ],
      "0.3": [
+      10,
+      0.344,
+      0.5
+     ],
+     "0.4": [
       1,
-      0.306,
+      0.492,
+      1.0
+     ],
+     "0.5": [
+      3,
+      0.54,
       0.0
      ]
     }
    },
    "misses": [
+    {
+     "name": "Savion Williams",
+     "st": "rec_yds",
+     "mean": 29.8,
+     "actual": 105.0,
+     "opp": "CHI"
+    },
+    {
+     "name": "Savion Williams",
+     "st": "rec",
+     "mean": 2.5,
+     "actual": 6.0,
+     "opp": "CHI"
+    },
+    {
+     "name": "Pat Bryant",
+     "st": "rec",
+     "mean": 4.3,
+     "actual": 10.0,
+     "opp": "BUF"
+    },
     {
      "name": "Marvin Harrison Jr.",
      "st": "rec",
@@ -2314,38 +2388,17 @@
      "opp": "PHI"
     },
     {
+     "name": "Caleb Williams",
+     "st": "pass_yds",
+     "mean": 253.0,
+     "actual": 120.0,
+     "opp": "GB"
+    },
+    {
      "name": "C.J. Stroud",
      "st": "pass_yds",
      "mean": 243.8,
      "actual": 114.0,
-     "opp": "PHI"
-    },
-    {
-     "name": "Nico Collins",
-     "st": "rec_yds",
-     "mean": 64.0,
-     "actual": 8.0,
-     "opp": "PHI"
-    },
-    {
-     "name": "Marvin Harrison Jr.",
-     "st": "rec_yds",
-     "mean": 34.6,
-     "actual": 66.0,
-     "opp": "PHI"
-    },
-    {
-     "name": "Dalton Schultz",
-     "st": "rec",
-     "mean": 3.1,
-     "actual": 0.0,
-     "opp": "PHI"
-    },
-    {
-     "name": "Xavier Hutchinson",
-     "st": "rec_yds",
-     "mean": 35.8,
-     "actual": 5.0,
      "opp": "PHI"
     }
    ]
