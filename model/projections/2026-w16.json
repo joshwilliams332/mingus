@@ -9270,7 +9270,7 @@
    ]
   },
   "2026_16_NYG_DET": {
-   "saved": "2026-12-27T19:05+00:00",
+   "saved": "2026-12-28T03:17+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -9280,12 +9280,12 @@
      "team": "DET",
      "opp": "NYG",
      "st": "pass_yds",
-     "mean": 255.8,
+     "mean": 255.6,
      "sd": 87.3,
      "mingus": 252.7,
-     "sleeper": 258.9,
+     "sleeper": 258.6,
      "line": 267.5,
-     "p_over": 0.4467,
+     "p_over": 0.4458,
      "inj": null
     },
     {
@@ -9295,13 +9295,13 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec_yds",
-     "mean": 24.3,
+     "mean": 24.2,
      "sd": 31.4,
-     "mingus": 24.3,
+     "mingus": 24.2,
      "sleeper": null,
      "line": 21.5,
-     "p_over": 0.355,
-     "inj": "DNP"
+     "p_over": 0.3528,
+     "inj": "Out"
     },
     {
      "pid": "00-0036309",
@@ -9316,7 +9316,7 @@
      "sleeper": null,
      "line": 1.5,
      "p_over": 0.4263,
-     "inj": "DNP"
+     "inj": "Out"
     },
     {
      "pid": "00-0036963",
@@ -9325,13 +9325,13 @@
      "team": "DET",
      "opp": "NYG",
      "st": "rec_yds",
-     "mean": 80.3,
+     "mean": 80.2,
      "sd": 64.9,
      "mingus": 81.2,
-     "sleeper": 79.3,
+     "sleeper": 79.2,
      "line": 80.5,
-     "p_over": 0.3602,
-     "inj": "Limited"
+     "p_over": 0.3594,
+     "inj": "Questionable"
     },
     {
      "pid": "00-0036963",
@@ -9346,7 +9346,7 @@
      "sleeper": 6.2,
      "line": 6.5,
      "p_over": 0.3725,
-     "inj": "Limited"
+     "inj": "Questionable"
     },
     {
      "pid": "00-0037240",
@@ -9355,12 +9355,12 @@
      "team": "DET",
      "opp": "NYG",
      "st": "rec_yds",
-     "mean": 69.8,
+     "mean": 69.7,
      "sd": 53.5,
-     "mingus": 72.5,
-     "sleeper": 67.0,
+     "mingus": 72.6,
+     "sleeper": 66.9,
      "line": 65.5,
-     "p_over": 0.4027,
+     "p_over": 0.4017,
      "inj": null
     },
     {
@@ -9385,12 +9385,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec_yds",
-     "mean": 57.5,
-     "sd": 48.8,
-     "mingus": 57.9,
-     "sleeper": 57.2,
+     "mean": 59.8,
+     "sd": 49.9,
+     "mingus": 60.4,
+     "sleeper": 59.2,
      "line": 55.5,
-     "p_over": 0.3744,
+     "p_over": 0.3971,
      "inj": null
     },
     {
@@ -9400,12 +9400,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec",
-     "mean": 5.4,
-     "sd": 4.2,
-     "mingus": 5.5,
-     "sleeper": 5.3,
+     "mean": 5.6,
+     "sd": 4.3,
+     "mingus": 5.7,
+     "sleeper": 5.5,
      "line": 5.5,
-     "p_over": 0.3555,
+     "p_over": 0.3768,
      "inj": null
     },
     {
@@ -9416,11 +9416,11 @@
      "opp": "NYG",
      "st": "rec_yds",
      "mean": 44.2,
-     "sd": 35.9,
+     "sd": 35.8,
      "mingus": 43.1,
-     "sleeper": 45.4,
+     "sleeper": 45.3,
      "line": 41.5,
-     "p_over": 0.3946,
+     "p_over": 0.395,
      "inj": null
     },
     {
@@ -9445,12 +9445,12 @@
      "team": "DET",
      "opp": "NYG",
      "st": "rush_yds",
-     "mean": 107.4,
+     "mean": 107.5,
      "sd": 77.3,
-     "mingus": 102.7,
-     "sleeper": 112.2,
+     "mingus": 102.6,
+     "sleeper": 112.3,
      "line": 113.5,
-     "p_over": 0.3414,
+     "p_over": 0.342,
      "inj": null
     },
     {
@@ -9460,12 +9460,12 @@
      "team": "DET",
      "opp": "NYG",
      "st": "rec_yds",
-     "mean": 38.9,
+     "mean": 38.8,
      "sd": 36.6,
      "mingus": 40.7,
-     "sleeper": 37.1,
+     "sleeper": 37.0,
      "line": 43.5,
-     "p_over": 0.2951,
+     "p_over": 0.2938,
      "inj": null
     },
     {
@@ -9490,12 +9490,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec_yds",
-     "mean": 77.3,
-     "sd": 64.3,
-     "mingus": 75.5,
+     "mean": 78.9,
+     "sd": 65.2,
+     "mingus": 78.9,
      "sleeper": 79.0,
      "line": 72.5,
-     "p_over": 0.392,
+     "p_over": 0.4038,
      "inj": null
     },
     {
@@ -9505,12 +9505,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec",
-     "mean": 6.2,
-     "sd": 4.4,
-     "mingus": 6.2,
+     "mean": 6.3,
+     "sd": 4.5,
+     "mingus": 6.5,
      "sleeper": 6.2,
      "line": 6.5,
-     "p_over": 0.347,
+     "p_over": 0.3558,
      "inj": null
     },
     {
@@ -9523,7 +9523,7 @@
      "mean": 56.6,
      "sd": 42.6,
      "mingus": 62.3,
-     "sleeper": 50.9,
+     "sleeper": 50.8,
      "line": 67.5,
      "p_over": 0.275,
      "inj": null
@@ -9535,12 +9535,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec_yds",
-     "mean": 42.9,
-     "sd": 42.6,
-     "mingus": 41.0,
-     "sleeper": 44.8,
+     "mean": 45.2,
+     "sd": 43.7,
+     "mingus": 42.8,
+     "sleeper": 47.7,
      "line": 38.5,
-     "p_over": 0.3884,
+     "p_over": 0.4173,
      "inj": null
     },
     {
@@ -9550,12 +9550,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rec",
-     "mean": 2.6,
-     "sd": 1.7,
-     "mingus": 2.6,
-     "sleeper": 2.5,
+     "mean": 2.7,
+     "sd": 1.8,
+     "mingus": 2.7,
+     "sleeper": 2.7,
      "line": 2.5,
-     "p_over": 0.4081,
+     "p_over": 0.43,
      "inj": null
     },
     {
@@ -9565,12 +9565,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "rush_yds",
-     "mean": 18.9,
-     "sd": 18.5,
-     "mingus": 18.9,
+     "mean": 18.8,
+     "sd": 18.4,
+     "mingus": 18.8,
      "sleeper": null,
      "line": 19.5,
-     "p_over": 0.3271,
+     "p_over": 0.3248,
      "inj": "Out"
     },
     {
@@ -9580,12 +9580,12 @@
      "team": "NYG",
      "opp": "DET",
      "st": "pass_yds",
-     "mean": 227.5,
-     "sd": 92.6,
-     "mingus": 196.5,
-     "sleeper": 258.4,
+     "mean": 226.9,
+     "sd": 92.5,
+     "mingus": 195.6,
+     "sleeper": 258.2,
      "line": 189.5,
-     "p_over": 0.6592,
+     "p_over": 0.657,
      "inj": null
     }
    ],
@@ -9596,16 +9596,7 @@
      "pos": "RB",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.7572,
-     "inj": null
-    },
-    {
-     "pid": "00-0040715",
-     "name": "Cam Skattebo",
-     "pos": "RB",
-     "team": "NYG",
-     "opp": "DET",
-     "p": 0.3932,
+     "p": 0.7574,
      "inj": null
     },
     {
@@ -9614,8 +9605,17 @@
      "pos": "WR",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.3896,
-     "inj": "Limited"
+     "p": 0.3901,
+     "inj": "Questionable"
+    },
+    {
+     "pid": "00-0040715",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "team": "NYG",
+     "opp": "DET",
+     "p": 0.3882,
+     "inj": null
     },
     {
      "pid": "00-0037240",
@@ -9623,7 +9623,7 @@
      "pos": "WR",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.3382,
+     "p": 0.3386,
      "inj": null
     },
     {
@@ -9632,7 +9632,7 @@
      "pos": "TE",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.326,
+     "p": 0.3213,
      "inj": null
     },
     {
@@ -9641,7 +9641,7 @@
      "pos": "WR",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.3055,
+     "p": 0.3011,
      "inj": null
     },
     {
@@ -9650,16 +9650,7 @@
      "pos": "TE",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.2845,
-     "inj": null
-    },
-    {
-     "pid": "00-0039384",
-     "name": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "team": "NYG",
-     "opp": "DET",
-     "p": 0.1905,
+     "p": 0.2849,
      "inj": null
     },
     {
@@ -9668,16 +9659,16 @@
      "pos": "RB",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.1881,
+     "p": 0.1884,
      "inj": null
     },
     {
-     "pid": "00-0041042",
-     "name": "Malachi Fields",
-     "pos": "WR",
+     "pid": "00-0039384",
+     "name": "Tyrone Tracy Jr.",
+     "pos": "RB",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.1833,
+     "p": 0.1873,
      "inj": null
     },
     {
@@ -9686,7 +9677,16 @@
      "pos": "WR",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.1826,
+     "p": 0.1829,
+     "inj": null
+    },
+    {
+     "pid": "00-0041042",
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "team": "NYG",
+     "opp": "DET",
+     "p": 0.1802,
      "inj": null
     },
     {
@@ -9695,7 +9695,7 @@
      "pos": "QB",
      "team": "DET",
      "opp": "NYG",
-     "p": 0.1756,
+     "p": 0.1759,
      "inj": null
     },
     {
@@ -9704,7 +9704,7 @@
      "pos": "RB",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.1539,
+     "p": 0.1512,
      "inj": null
     },
     {
@@ -9713,8 +9713,8 @@
      "pos": "WR",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.1473,
-     "inj": "DNP"
+     "p": 0.1447,
+     "inj": "Out"
     },
     {
      "pid": "00-0039847",
@@ -9722,7 +9722,7 @@
      "pos": "TE",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.1448,
+     "p": 0.1422,
      "inj": null
     },
     {
@@ -9731,7 +9731,7 @@
      "pos": "RB",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.1431,
+     "p": 0.1405,
      "inj": "Out"
     },
     {
@@ -9740,7 +9740,7 @@
      "pos": "QB",
      "team": "NYG",
      "opp": "DET",
-     "p": 0.1332,
+     "p": 0.1307,
      "inj": null
     }
    ]
