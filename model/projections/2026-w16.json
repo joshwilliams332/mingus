@@ -9270,7 +9270,7 @@
    ]
   },
   "2026_16_NYG_DET": {
-   "saved": "2026-12-28T03:17+00:00",
+   "saved": "2026-12-28T23:16+00:00",
    "settings": "2026-11-17T21:38+00:00",
    "rows": [
     {
@@ -9296,11 +9296,11 @@
      "opp": "DET",
      "st": "rec_yds",
      "mean": 24.2,
-     "sd": 31.4,
+     "sd": 31.3,
      "mingus": 24.2,
      "sleeper": null,
      "line": 21.5,
-     "p_over": 0.3528,
+     "p_over": 0.3533,
      "inj": "Out"
     },
     {
@@ -9357,7 +9357,7 @@
      "st": "rec_yds",
      "mean": 69.7,
      "sd": 53.5,
-     "mingus": 72.6,
+     "mingus": 72.5,
      "sleeper": 66.9,
      "line": 65.5,
      "p_over": 0.4017,
@@ -9445,12 +9445,12 @@
      "team": "DET",
      "opp": "NYG",
      "st": "rush_yds",
-     "mean": 107.5,
+     "mean": 107.4,
      "sd": 77.3,
      "mingus": 102.6,
      "sleeper": 112.3,
      "line": 113.5,
-     "p_over": 0.342,
+     "p_over": 0.3414,
      "inj": null
     },
     {
@@ -9492,7 +9492,7 @@
      "st": "rec_yds",
      "mean": 78.9,
      "sd": 65.2,
-     "mingus": 78.9,
+     "mingus": 78.8,
      "sleeper": 79.0,
      "line": 72.5,
      "p_over": 0.4038,
@@ -9537,7 +9537,7 @@
      "st": "rec_yds",
      "mean": 45.2,
      "sd": 43.7,
-     "mingus": 42.8,
+     "mingus": 42.7,
      "sleeper": 47.7,
      "line": 38.5,
      "p_over": 0.4173,
