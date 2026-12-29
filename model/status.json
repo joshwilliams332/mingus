@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T04:56+00:00",
+ "checked": "2026-12-29T20:41+00:00",
  "settings": {
   "state": "current"
  },
@@ -7,7 +7,7 @@
   "week": 17,
   "state": "saved",
   "games": 16,
-  "rows": 440
+  "rows": 441
  },
  "scored_weeks": [
   "8",
@@ -21,12 +21,14 @@
   "16"
  ],
  "tuning": {
-  "week": 15,
+  "week": 16,
   "state": "done",
-  "decision": "kept"
+  "decision": "kept",
+  "new": true
  },
  "report": {
-  "week": 15,
-  "state": "done"
+  "week": 16,
+  "state": "done",
+  "new": true
  }
 }
