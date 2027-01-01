@@ -2541,6 +2541,171 @@
      "opp": "CIN"
     }
    ]
+  },
+  "17": {
+   "n": 20,
+   "brier": 0.3097,
+   "coin": 0.25,
+   "by_stat": {
+    "pass_yds": {
+     "n": 2,
+     "mae": 103.3,
+     "bias_pct": -38.9,
+     "brier": 0.2157,
+     "coin": 0.25
+    },
+    "rush_yds": {
+     "n": 4,
+     "mae": 29.77,
+     "bias_pct": 5.8,
+     "brier": 0.2712,
+     "coin": 0.25
+    },
+    "rec_yds": {
+     "n": 7,
+     "mae": 33.13,
+     "bias_pct": -38.1,
+     "brier": 0.3186,
+     "coin": 0.25
+    },
+    "rec": {
+     "n": 7,
+     "mae": 2.27,
+     "bias_pct": -37.1,
+     "brier": 0.3497,
+     "coin": 0.25
+    }
+   },
+   "sources": {
+    "n": 20,
+    "ours": 42.5,
+    "sleeper": 34.5,
+    "blend": 38.5
+   },
+   "days": {
+    "2026-12-31": {
+     "n": 20,
+     "brier": 0.3097,
+     "coin": 0.25,
+     "by_stat": {
+      "pass_yds": {
+       "n": 2,
+       "mae": 103.3,
+       "bias_pct": -38.9,
+       "brier": 0.2157,
+       "coin": 0.25
+      },
+      "rush_yds": {
+       "n": 4,
+       "mae": 29.77,
+       "bias_pct": 5.8,
+       "brier": 0.2712,
+       "coin": 0.25
+      },
+      "rec_yds": {
+       "n": 7,
+       "mae": 33.13,
+       "bias_pct": -38.1,
+       "brier": 0.3186,
+       "coin": 0.25
+      },
+      "rec": {
+       "n": 7,
+       "mae": 2.27,
+       "bias_pct": -37.1,
+       "brier": 0.3497,
+       "coin": 0.25
+      }
+     },
+     "sources": {
+      "n": 20,
+      "ours": 42.5,
+      "sleeper": 34.5,
+      "blend": 38.5
+     },
+     "slot": "TNF",
+     "games": 1
+    }
+   },
+   "complete": false,
+   "td": {
+    "n": 17,
+    "brier": 0.1268,
+    "flat": 0.1453,
+    "avg_p": 0.267,
+    "rate": 0.176,
+    "calib": {
+     "0.1": [
+      6,
+      0.156,
+      0.0
+     ],
+     "0.2": [
+      5,
+      0.227,
+      0.2
+     ],
+     "0.3": [
+      3,
+      0.352,
+      0.0
+     ],
+     "0.4": [
+      2,
+      0.452,
+      0.5
+     ],
+     "0.5": [
+      1,
+      0.511,
+      1.0
+     ]
+    }
+   },
+   "misses": [
+    {
+     "name": "Justice Hill",
+     "st": "rec_yds",
+     "mean": 20.6,
+     "actual": 53.0,
+     "opp": "CIN"
+    },
+    {
+     "name": "Justice Hill",
+     "st": "rec",
+     "mean": 3.1,
+     "actual": 6.0,
+     "opp": "CIN"
+    },
+    {
+     "name": "Derrick Henry",
+     "st": "rush_yds",
+     "mean": 55.0,
+     "actual": 109.0,
+     "opp": "CIN"
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "st": "rec",
+     "mean": 6.6,
+     "actual": 12.0,
+     "opp": "BAL"
+    },
+    {
+     "name": "Jacoby Brissett",
+     "st": "pass_yds",
+     "mean": 234.2,
+     "actual": 328.0,
+     "opp": "CIN"
+    },
+    {
+     "name": "Chase Brown",
+     "st": "rush_yds",
+     "mean": 52.6,
+     "actual": 12.0,
+     "opp": "BAL"
+    }
+   ]
   }
  }
 }
